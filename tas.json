@@ -1,0 +1,453 @@
+[
+    {
+        "x": [
+            "24",
+            "43"
+        ],
+        "y": [
+            1,
+            1
+        ],
+        "showlegend": true,
+        "hoverinfo": [
+            "text",
+            "text"
+        ],
+        "text": [
+            "</br>Enterobacterales</br>December 2018</br>Tasmania</br>IMP</br>n = 1",
+            "</br>Enterobacterales</br>July 2020</br>Tasmania</br>IMP</br>n = 1"
+        ],
+        "hoverlabel": {
+            "bgcolor": "white"
+        },
+        "textposition": [
+            "none",
+            "none"
+        ],
+        "type": "bar",
+        "width": [
+            0.8,
+            0.8
+        ],
+        "name": "IMP",
+        "marker": {
+            "color": "rgba(31,119,180,1)",
+            "line": {
+                "color": "rgba(31,119,180,1)"
+            }
+        },
+        "error_y": {
+            "color": "rgba(31,119,180,1)"
+        },
+        "error_x": {
+            "color": "rgba(31,119,180,1)"
+        },
+        "xaxis": "x",
+        "yaxis": "y",
+        "frame": null
+    },
+    {
+        "x": [
+            "26",
+            "34"
+        ],
+        "y": [
+            1,
+            1
+        ],
+        "showlegend": true,
+        "hoverinfo": [
+            "text",
+            "text"
+        ],
+        "text": [
+            "</br>Enterobacterales</br>February 2019</br>Tasmania</br>KPC</br>n = 1",
+            "</br>Enterobacterales</br>October 2019</br>Tasmania</br>KPC</br>n = 1"
+        ],
+        "hoverlabel": {
+            "bgcolor": "white"
+        },
+        "textposition": [
+            "none",
+            "none"
+        ],
+        "type": "bar",
+        "width": [
+            0.8,
+            0.8
+        ],
+        "name": "KPC",
+        "marker": {
+            "color": "rgba(255,127,14,1)",
+            "line": {
+                "color": "rgba(255,127,14,1)"
+            }
+        },
+        "error_y": {
+            "color": "rgba(255,127,14,1)"
+        },
+        "error_x": {
+            "color": "rgba(255,127,14,1)"
+        },
+        "xaxis": "x",
+        "yaxis": "y",
+        "frame": null
+    },
+    {
+        "x": [
+            "62",
+            "66",
+            "69",
+            "82",
+            "84",
+            "86",
+            "87",
+            "88",
+            "89",
+            "92",
+            "94",
+            "100"
+        ],
+        "y": [
+            1,
+            2,
+            1,
+            2,
+            1,
+            1,
+            1,
+            5,
+            1,
+            1,
+            2,
+            1
+        ],
+        "showlegend": true,
+        "hoverinfo": [
+            "text",
+            "text",
+            "text",
+            "text",
+            "text",
+            "text",
+            "text",
+            "text",
+            "text",
+            "text",
+            "text",
+            "text"
+        ],
+        "text": [
+            "</br>Enterobacterales</br>February 2022</br>Tasmania</br>NDM</br>n = 1",
+            "</br>Enterobacterales</br>June 2022</br>Tasmania</br>NDM</br>n = 2",
+            "</br>Enterobacterales</br>September 2022</br>Tasmania</br>NDM</br>n = 1",
+            "</br>Enterobacterales</br>October 2023</br>Tasmania</br>NDM</br>n = 2",
+            "</br>Enterobacterales</br>December 2023</br>Tasmania</br>NDM</br>n = 1",
+            "</br>Enterobacterales</br>February 2024</br>Tasmania</br>NDM</br>n = 1",
+            "</br>Enterobacterales</br>March 2024</br>Tasmania</br>NDM</br>n = 1",
+            "</br>Enterobacterales</br>April 2024</br>Tasmania</br>NDM</br>n = 5",
+            "</br>Enterobacterales</br>May 2024</br>Tasmania</br>NDM</br>n = 1",
+            "</br>Enterobacterales</br>August 2024</br>Tasmania</br>NDM</br>n = 1",
+            "</br>Enterobacterales</br>October 2024</br>Tasmania</br>NDM</br>n = 2",
+            "</br>Enterobacterales</br>April 2025</br>Tasmania</br>NDM</br>n = 1"
+        ],
+        "hoverlabel": {
+            "bgcolor": "white"
+        },
+        "textposition": [
+            "none",
+            "none",
+            "none",
+            "none",
+            "none",
+            "none",
+            "none",
+            "none",
+            "none",
+            "none",
+            "none",
+            "none"
+        ],
+        "type": "bar",
+        "width": [
+            0.8,
+            0.8,
+            0.8,
+            0.8,
+            0.8,
+            0.8,
+            0.8,
+            0.8,
+            0.8,
+            0.8,
+            0.8,
+            0.8
+        ],
+        "name": "NDM",
+        "marker": {
+            "color": "rgba(44,160,44,1)",
+            "line": {
+                "color": "rgba(44,160,44,1)"
+            }
+        },
+        "error_y": {
+            "color": "rgba(44,160,44,1)"
+        },
+        "error_x": {
+            "color": "rgba(44,160,44,1)"
+        },
+        "xaxis": "x",
+        "yaxis": "y",
+        "frame": null
+    },
+    {
+        "x": [
+            "21",
+            "23"
+        ],
+        "y": [
+            1,
+            1
+        ],
+        "showlegend": true,
+        "hoverinfo": [
+            "text",
+            "text"
+        ],
+        "text": [
+            "</br>Enterobacterales</br>September 2018</br>Tasmania</br>NDM, OXA-48-like</br>n = 1",
+            "</br>Enterobacterales</br>November 2018</br>Tasmania</br>NDM, OXA-48-like</br>n = 1"
+        ],
+        "hoverlabel": {
+            "bgcolor": "white"
+        },
+        "textposition": [
+            "none",
+            "none"
+        ],
+        "type": "bar",
+        "width": [
+            0.8,
+            0.8
+        ],
+        "name": "NDM, OXA-48-like",
+        "marker": {
+            "color": "rgba(214,39,40,1)",
+            "line": {
+                "color": "rgba(214,39,40,1)"
+            }
+        },
+        "error_y": {
+            "color": "rgba(214,39,40,1)"
+        },
+        "error_x": {
+            "color": "rgba(214,39,40,1)"
+        },
+        "xaxis": "x",
+        "yaxis": "y",
+        "frame": null
+    },
+    {
+        "x": [
+            "21"
+        ],
+        "y": [
+            1
+        ],
+        "showlegend": true,
+        "hoverinfo": "text",
+        "text": "</br>Enterobacterales</br>September 2018</br>Tasmania</br>NDM, OXA-48-like, armA, rmtB</br>n = 1",
+        "hoverlabel": {
+            "bgcolor": "white"
+        },
+        "textposition": "none",
+        "type": "bar",
+        "width": 0.8,
+        "name": "NDM, OXA-48-like, armA, rmtB",
+        "marker": {
+            "color": "rgba(148,103,189,1)",
+            "line": {
+                "color": "rgba(148,103,189,1)"
+            }
+        },
+        "error_y": {
+            "color": "rgba(148,103,189,1)"
+        },
+        "error_x": {
+            "color": "rgba(148,103,189,1)"
+        },
+        "xaxis": "x",
+        "yaxis": "y",
+        "frame": null
+    },
+    {
+        "x": [
+            "46"
+        ],
+        "y": [
+            1
+        ],
+        "showlegend": true,
+        "hoverinfo": "text",
+        "text": "</br>Enterobacterales</br>October 2020</br>Tasmania</br>NDM, rmtB</br>n = 1",
+        "hoverlabel": {
+            "bgcolor": "white"
+        },
+        "textposition": "none",
+        "type": "bar",
+        "width": 0.8,
+        "name": "NDM, rmtB",
+        "marker": {
+            "color": "rgba(140,86,75,1)",
+            "line": {
+                "color": "rgba(140,86,75,1)"
+            }
+        },
+        "error_y": {
+            "color": "rgba(140,86,75,1)"
+        },
+        "error_x": {
+            "color": "rgba(140,86,75,1)"
+        },
+        "xaxis": "x",
+        "yaxis": "y",
+        "frame": null
+    },
+    {
+        "x": [
+            "19",
+            "34",
+            "62",
+            "94",
+            "100",
+            "104"
+        ],
+        "y": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+        ],
+        "showlegend": true,
+        "hoverinfo": [
+            "text",
+            "text",
+            "text",
+            "text",
+            "text",
+            "text"
+        ],
+        "text": [
+            "</br>Enterobacterales</br>July 2018</br>Tasmania</br>OXA-48-like</br>n = 1",
+            "</br>Enterobacterales</br>October 2019</br>Tasmania</br>OXA-48-like</br>n = 1",
+            "</br>Enterobacterales</br>February 2022</br>Tasmania</br>OXA-48-like</br>n = 1",
+            "</br>Enterobacterales</br>October 2024</br>Tasmania</br>OXA-48-like</br>n = 1",
+            "</br>Enterobacterales</br>April 2025</br>Tasmania</br>OXA-48-like</br>n = 1",
+            "</br>Enterobacterales</br>August 2025</br>Tasmania</br>OXA-48-like</br>n = 1"
+        ],
+        "hoverlabel": {
+            "bgcolor": "white"
+        },
+        "textposition": [
+            "none",
+            "none",
+            "none",
+            "none",
+            "none",
+            "none"
+        ],
+        "type": "bar",
+        "width": [
+            0.8,
+            0.8,
+            0.8,
+            0.8,
+            0.8,
+            0.8
+        ],
+        "name": "OXA-48-like",
+        "marker": {
+            "color": "rgba(227,119,194,1)",
+            "line": {
+                "color": "rgba(227,119,194,1)"
+            }
+        },
+        "error_y": {
+            "color": "rgba(227,119,194,1)"
+        },
+        "error_x": {
+            "color": "rgba(227,119,194,1)"
+        },
+        "xaxis": "x",
+        "yaxis": "y",
+        "frame": null
+    },
+    {
+        "x": [
+            "10"
+        ],
+        "y": [
+            2
+        ],
+        "showlegend": true,
+        "hoverinfo": "text",
+        "text": "</br>Enterobacterales</br>October 2017</br>Tasmania</br>VIM</br>n = 2",
+        "hoverlabel": {
+            "bgcolor": "white"
+        },
+        "textposition": "none",
+        "type": "bar",
+        "width": 0.8,
+        "name": "VIM",
+        "marker": {
+            "color": "rgba(127,127,127,1)",
+            "line": {
+                "color": "rgba(127,127,127,1)"
+            }
+        },
+        "error_y": {
+            "color": "rgba(127,127,127,1)"
+        },
+        "error_x": {
+            "color": "rgba(127,127,127,1)"
+        },
+        "xaxis": "x",
+        "yaxis": "y",
+        "frame": null
+    },
+    {
+        "x": [
+            "46"
+        ],
+        "y": [
+            1
+        ],
+        "showlegend": true,
+        "hoverinfo": "text",
+        "text": "</br>Enterobacterales</br>October 2020</br>Tasmania</br>rmtF</br>n = 1",
+        "hoverlabel": {
+            "bgcolor": "white"
+        },
+        "textposition": "none",
+        "type": "bar",
+        "width": 0.8,
+        "name": "rmtF",
+        "marker": {
+            "color": "rgba(188,189,34,1)",
+            "line": {
+                "color": "rgba(188,189,34,1)"
+            }
+        },
+        "error_y": {
+            "color": "rgba(188,189,34,1)"
+        },
+        "error_x": {
+            "color": "rgba(188,189,34,1)"
+        },
+        "xaxis": "x",
+        "yaxis": "y",
+        "frame": null
+    }
+]

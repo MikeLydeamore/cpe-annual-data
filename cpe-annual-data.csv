@@ -1,0 +1,3214 @@
+x,y,month_yr,state,mechanism,n
+1,1,January 2017,Australian Capital Territory,IMP,1
+2,1,February 2017,Australian Capital Territory,IMP,1
+3,3,March 2017,Australian Capital Territory,IMP,3
+4,4,April 2017,Australian Capital Territory,IMP,4
+5,1,May 2017,Australian Capital Territory,IMP,1
+6,2,June 2017,Australian Capital Territory,IMP,2
+7,1,July 2017,Australian Capital Territory,IMP,1
+8,3,August 2017,Australian Capital Territory,IMP,3
+9,2,September 2017,Australian Capital Territory,IMP,2
+10,1,October 2017,Australian Capital Territory,IMP,1
+11,3,November 2017,Australian Capital Territory,IMP,3
+12,1,December 2017,Australian Capital Territory,IMP,1
+14,3,February 2018,Australian Capital Territory,IMP,3
+16,1,April 2018,Australian Capital Territory,IMP,1
+17,1,May 2018,Australian Capital Territory,IMP,1
+19,2,July 2018,Australian Capital Territory,IMP,2
+20,2,August 2018,Australian Capital Territory,IMP,2
+21,1,September 2018,Australian Capital Territory,IMP,1
+22,1,October 2018,Australian Capital Territory,IMP,1
+23,2,November 2018,Australian Capital Territory,IMP,2
+27,2,March 2019,Australian Capital Territory,IMP,2
+32,1,August 2019,Australian Capital Territory,IMP,1
+33,1,September 2019,Australian Capital Territory,IMP,1
+35,1,November 2019,Australian Capital Territory,IMP,1
+36,1,December 2019,Australian Capital Territory,IMP,1
+37,1,January 2020,Australian Capital Territory,IMP,1
+40,1,April 2020,Australian Capital Territory,IMP,1
+41,1,May 2020,Australian Capital Territory,IMP,1
+42,1,June 2020,Australian Capital Territory,IMP,1
+43,1,July 2020,Australian Capital Territory,IMP,1
+46,2,October 2020,Australian Capital Territory,IMP,2
+51,1,March 2021,Australian Capital Territory,IMP,1
+52,1,April 2021,Australian Capital Territory,IMP,1
+53,1,May 2021,Australian Capital Territory,IMP,1
+55,2,July 2021,Australian Capital Territory,IMP,2
+56,2,August 2021,Australian Capital Territory,IMP,2
+58,2,October 2021,Australian Capital Territory,IMP,2
+61,1,January 2022,Australian Capital Territory,IMP,1
+62,3,February 2022,Australian Capital Territory,IMP,3
+65,2,May 2022,Australian Capital Territory,IMP,2
+66,1,June 2022,Australian Capital Territory,IMP,1
+69,1,September 2022,Australian Capital Territory,IMP,1
+72,1,December 2022,Australian Capital Territory,IMP,1
+74,2,February 2023,Australian Capital Territory,IMP,2
+83,1,November 2023,Australian Capital Territory,IMP,1
+88,1,April 2024,Australian Capital Territory,IMP,1
+89,1,May 2024,Australian Capital Territory,IMP,1
+92,1,August 2024,Australian Capital Territory,IMP,1
+97,1,January 2025,Australian Capital Territory,IMP,1
+98,1,February 2025,Australian Capital Territory,IMP,1
+99,1,March 2025,Australian Capital Territory,IMP,1
+100,1,April 2025,Australian Capital Territory,IMP,1
+1,1,January 2017,Australian Capital Territory,NDM,1
+7,1,July 2017,Australian Capital Territory,NDM,1
+14,1,February 2018,Australian Capital Territory,NDM,1
+16,1,April 2018,Australian Capital Territory,NDM,1
+22,1,October 2018,Australian Capital Territory,NDM,1
+28,2,April 2019,Australian Capital Territory,NDM,2
+38,1,February 2020,Australian Capital Territory,NDM,1
+63,1,March 2022,Australian Capital Territory,NDM,1
+65,2,May 2022,Australian Capital Territory,NDM,2
+89,2,May 2024,Australian Capital Territory,NDM,2
+96,1,December 2024,Australian Capital Territory,NDM,1
+98,1,February 2025,Australian Capital Territory,NDM,1
+100,1,April 2025,Australian Capital Territory,NDM,1
+101,1,May 2025,Australian Capital Territory,NDM,1
+103,1,July 2025,Australian Capital Territory,NDM,1
+105,1,September 2025,Australian Capital Territory,NDM,1
+69,1,September 2022,Australian Capital Territory,"NDM, OXA-48-like",1
+77,1,May 2023,Australian Capital Territory,"NDM, OXA-48-like",1
+82,1,October 2023,Australian Capital Territory,"NDM, OXA-48-like",1
+105,1,September 2025,Australian Capital Territory,"NDM, OXA-48-like",1
+79,1,July 2023,Australian Capital Territory,"NDM, OXA-48-like, armA",1
+83,1,November 2023,Australian Capital Territory,"NDM, OXA-48-like, rmtB",1
+81,1,September 2023,Australian Capital Territory,"NDM, rmtC",1
+4,1,April 2017,Australian Capital Territory,OXA-48-like,1
+11,1,November 2017,Australian Capital Territory,OXA-48-like,1
+32,1,August 2019,Australian Capital Territory,OXA-48-like,1
+38,1,February 2020,Australian Capital Territory,OXA-48-like,1
+52,1,April 2021,Australian Capital Territory,OXA-48-like,1
+53,1,May 2021,Australian Capital Territory,OXA-48-like,1
+80,2,August 2023,Australian Capital Territory,OXA-48-like,2
+86,1,February 2024,Australian Capital Territory,OXA-48-like,1
+89,1,May 2024,Australian Capital Territory,OXA-48-like,1
+91,1,July 2024,Australian Capital Territory,OXA-48-like,1
+94,1,October 2024,Australian Capital Territory,OXA-48-like,1
+97,2,January 2025,Australian Capital Territory,OXA-48-like,2
+99,1,March 2025,Australian Capital Territory,OXA-48-like,1
+79,1,July 2023,Australian Capital Territory,"OXA-48-like, rmtF",1
+4,1,April 2017,Australian Capital Territory,armA,1
+22,1,October 2018,Australian Capital Territory,armA,1
+59,1,November 2021,Australian Capital Territory,rmtB,1
+103,1,July 2025,Australian Capital Territory,rmtB,1
+5,1,May 2017,Australia,FRI,1
+17,1,May 2018,Australia,GES,1
+102,1,June 2025,Australia,GES,1
+101,1,May 2025,Australia,"GES, IMP",1
+89,1,May 2024,Australia,"GES, KPC",1
+96,1,December 2024,Australia,"GES, KPC, NDM",1
+4,1,April 2017,Australia,IMI,1
+12,1,December 2017,Australia,IMI,1
+22,1,October 2018,Australia,IMI,1
+23,2,November 2018,Australia,IMI,2
+24,1,December 2018,Australia,IMI,1
+25,1,January 2019,Australia,IMI,1
+28,1,April 2019,Australia,IMI,1
+30,1,June 2019,Australia,IMI,1
+31,1,July 2019,Australia,IMI,1
+32,1,August 2019,Australia,IMI,1
+35,1,November 2019,Australia,IMI,1
+36,1,December 2019,Australia,IMI,1
+37,1,January 2020,Australia,IMI,1
+38,1,February 2020,Australia,IMI,1
+43,1,July 2020,Australia,IMI,1
+47,1,November 2020,Australia,IMI,1
+48,1,December 2020,Australia,IMI,1
+53,1,May 2021,Australia,IMI,1
+59,2,November 2021,Australia,IMI,2
+64,1,April 2022,Australia,IMI,1
+65,2,May 2022,Australia,IMI,2
+66,1,June 2022,Australia,IMI,1
+67,3,July 2022,Australia,IMI,3
+69,1,September 2022,Australia,IMI,1
+75,1,March 2023,Australia,IMI,1
+80,1,August 2023,Australia,IMI,1
+83,3,November 2023,Australia,IMI,3
+86,3,February 2024,Australia,IMI,3
+87,1,March 2024,Australia,IMI,1
+88,2,April 2024,Australia,IMI,2
+89,1,May 2024,Australia,IMI,1
+93,2,September 2024,Australia,IMI,2
+94,1,October 2024,Australia,IMI,1
+95,1,November 2024,Australia,IMI,1
+96,1,December 2024,Australia,IMI,1
+97,2,January 2025,Australia,IMI,2
+98,1,February 2025,Australia,IMI,1
+99,1,March 2025,Australia,IMI,1
+100,2,April 2025,Australia,IMI,2
+101,1,May 2025,Australia,IMI,1
+102,2,June 2025,Australia,IMI,2
+103,3,July 2025,Australia,IMI,3
+104,1,August 2025,Australia,IMI,1
+1,25,January 2017,Australia,IMP,25
+2,32,February 2017,Australia,IMP,32
+3,23,March 2017,Australia,IMP,23
+4,18,April 2017,Australia,IMP,18
+5,35,May 2017,Australia,IMP,35
+6,25,June 2017,Australia,IMP,25
+7,29,July 2017,Australia,IMP,29
+8,15,August 2017,Australia,IMP,15
+9,19,September 2017,Australia,IMP,19
+10,26,October 2017,Australia,IMP,26
+11,23,November 2017,Australia,IMP,23
+12,17,December 2017,Australia,IMP,17
+13,36,January 2018,Australia,IMP,36
+14,27,February 2018,Australia,IMP,27
+15,18,March 2018,Australia,IMP,18
+16,34,April 2018,Australia,IMP,34
+17,26,May 2018,Australia,IMP,26
+18,31,June 2018,Australia,IMP,31
+19,28,July 2018,Australia,IMP,28
+20,14,August 2018,Australia,IMP,14
+21,31,September 2018,Australia,IMP,31
+22,39,October 2018,Australia,IMP,39
+23,35,November 2018,Australia,IMP,35
+24,52,December 2018,Australia,IMP,52
+25,56,January 2019,Australia,IMP,56
+26,54,February 2019,Australia,IMP,54
+27,62,March 2019,Australia,IMP,62
+28,33,April 2019,Australia,IMP,33
+29,39,May 2019,Australia,IMP,39
+30,40,June 2019,Australia,IMP,40
+31,31,July 2019,Australia,IMP,31
+32,45,August 2019,Australia,IMP,45
+33,38,September 2019,Australia,IMP,38
+34,26,October 2019,Australia,IMP,26
+35,42,November 2019,Australia,IMP,42
+36,39,December 2019,Australia,IMP,39
+37,37,January 2020,Australia,IMP,37
+38,34,February 2020,Australia,IMP,34
+39,28,March 2020,Australia,IMP,28
+40,25,April 2020,Australia,IMP,25
+41,36,May 2020,Australia,IMP,36
+42,33,June 2020,Australia,IMP,33
+43,40,July 2020,Australia,IMP,40
+44,29,August 2020,Australia,IMP,29
+45,35,September 2020,Australia,IMP,35
+46,34,October 2020,Australia,IMP,34
+47,22,November 2020,Australia,IMP,22
+48,33,December 2020,Australia,IMP,33
+49,35,January 2021,Australia,IMP,35
+50,40,February 2021,Australia,IMP,40
+51,24,March 2021,Australia,IMP,24
+52,31,April 2021,Australia,IMP,31
+53,47,May 2021,Australia,IMP,47
+54,31,June 2021,Australia,IMP,31
+55,22,July 2021,Australia,IMP,22
+56,30,August 2021,Australia,IMP,30
+57,25,September 2021,Australia,IMP,25
+58,26,October 2021,Australia,IMP,26
+59,30,November 2021,Australia,IMP,30
+60,29,December 2021,Australia,IMP,29
+61,28,January 2022,Australia,IMP,28
+62,41,February 2022,Australia,IMP,41
+63,37,March 2022,Australia,IMP,37
+64,41,April 2022,Australia,IMP,41
+65,53,May 2022,Australia,IMP,53
+66,32,June 2022,Australia,IMP,32
+67,36,July 2022,Australia,IMP,36
+68,28,August 2022,Australia,IMP,28
+69,37,September 2022,Australia,IMP,37
+70,43,October 2022,Australia,IMP,43
+71,30,November 2022,Australia,IMP,30
+72,27,December 2022,Australia,IMP,27
+73,49,January 2023,Australia,IMP,49
+74,42,February 2023,Australia,IMP,42
+75,50,March 2023,Australia,IMP,50
+76,35,April 2023,Australia,IMP,35
+77,41,May 2023,Australia,IMP,41
+78,33,June 2023,Australia,IMP,33
+79,39,July 2023,Australia,IMP,39
+80,34,August 2023,Australia,IMP,34
+81,26,September 2023,Australia,IMP,26
+82,28,October 2023,Australia,IMP,28
+83,46,November 2023,Australia,IMP,46
+84,38,December 2023,Australia,IMP,38
+85,49,January 2024,Australia,IMP,49
+86,72,February 2024,Australia,IMP,72
+87,52,March 2024,Australia,IMP,52
+88,51,April 2024,Australia,IMP,51
+89,57,May 2024,Australia,IMP,57
+90,48,June 2024,Australia,IMP,48
+91,36,July 2024,Australia,IMP,36
+92,41,August 2024,Australia,IMP,41
+93,36,September 2024,Australia,IMP,36
+94,43,October 2024,Australia,IMP,43
+95,41,November 2024,Australia,IMP,41
+96,58,December 2024,Australia,IMP,58
+97,50,January 2025,Australia,IMP,50
+98,49,February 2025,Australia,IMP,49
+99,54,March 2025,Australia,IMP,54
+100,57,April 2025,Australia,IMP,57
+101,46,May 2025,Australia,IMP,46
+102,62,June 2025,Australia,IMP,62
+103,49,July 2025,Australia,IMP,49
+104,45,August 2025,Australia,IMP,45
+105,32,September 2025,Australia,IMP,32
+12,1,December 2017,Australia,"IMP, KPC",1
+96,1,December 2024,Australia,"IMP, KPC",1
+21,1,September 2018,Australia,"IMP, NDM",1
+24,1,December 2018,Australia,"IMP, NDM",1
+42,1,June 2020,Australia,"IMP, NDM",1
+45,1,September 2020,Australia,"IMP, NDM",1
+46,1,October 2020,Australia,"IMP, NDM",1
+48,2,December 2020,Australia,"IMP, NDM",2
+51,1,March 2021,Australia,"IMP, NDM",1
+53,1,May 2021,Australia,"IMP, NDM",1
+54,1,June 2021,Australia,"IMP, NDM",1
+56,1,August 2021,Australia,"IMP, NDM",1
+58,1,October 2021,Australia,"IMP, NDM",1
+64,4,April 2022,Australia,"IMP, NDM",4
+65,1,May 2022,Australia,"IMP, NDM",1
+74,2,February 2023,Australia,"IMP, NDM",2
+75,1,March 2023,Australia,"IMP, NDM",1
+76,1,April 2023,Australia,"IMP, NDM",1
+77,2,May 2023,Australia,"IMP, NDM",2
+79,1,July 2023,Australia,"IMP, NDM",1
+83,2,November 2023,Australia,"IMP, NDM",2
+86,2,February 2024,Australia,"IMP, NDM",2
+87,1,March 2024,Australia,"IMP, NDM",1
+88,1,April 2024,Australia,"IMP, NDM",1
+89,1,May 2024,Australia,"IMP, NDM",1
+90,3,June 2024,Australia,"IMP, NDM",3
+92,3,August 2024,Australia,"IMP, NDM",3
+94,2,October 2024,Australia,"IMP, NDM",2
+95,1,November 2024,Australia,"IMP, NDM",1
+96,1,December 2024,Australia,"IMP, NDM",1
+97,1,January 2025,Australia,"IMP, NDM",1
+98,3,February 2025,Australia,"IMP, NDM",3
+99,1,March 2025,Australia,"IMP, NDM",1
+100,1,April 2025,Australia,"IMP, NDM",1
+101,2,May 2025,Australia,"IMP, NDM",2
+102,1,June 2025,Australia,"IMP, NDM",1
+104,2,August 2025,Australia,"IMP, NDM",2
+105,1,September 2025,Australia,"IMP, NDM",1
+45,1,September 2020,Australia,"IMP, NDM, MCR",1
+6,1,June 2017,Australia,"IMP, OXA-48-like",1
+8,1,August 2017,Australia,"IMP, OXA-48-like",1
+11,1,November 2017,Australia,"IMP, OXA-48-like",1
+38,1,February 2020,Australia,"IMP, OXA-48-like",1
+42,1,June 2020,Australia,"IMP, OXA-48-like",1
+48,1,December 2020,Australia,"IMP, OXA-48-like",1
+49,4,January 2021,Australia,"IMP, OXA-48-like",4
+52,1,April 2021,Australia,"IMP, OXA-48-like",1
+53,1,May 2021,Australia,"IMP, OXA-48-like",1
+55,1,July 2021,Australia,"IMP, OXA-48-like",1
+58,1,October 2021,Australia,"IMP, OXA-48-like",1
+80,1,August 2023,Australia,"IMP, OXA-48-like",1
+98,1,February 2025,Australia,"IMP, OXA-48-like",1
+99,1,March 2025,Australia,"IMP, OXA-48-like",1
+40,1,April 2020,Australia,"IMP, OXA-48-like, armA",1
+81,1,September 2023,Australia,"IMP, VIM",1
+44,1,August 2020,Australia,"IMP, armA",1
+2,2,February 2017,Australia,KPC,2
+3,1,March 2017,Australia,KPC,1
+4,1,April 2017,Australia,KPC,1
+5,6,May 2017,Australia,KPC,6
+6,2,June 2017,Australia,KPC,2
+7,3,July 2017,Australia,KPC,3
+8,3,August 2017,Australia,KPC,3
+10,1,October 2017,Australia,KPC,1
+11,4,November 2017,Australia,KPC,4
+14,4,February 2018,Australia,KPC,4
+16,6,April 2018,Australia,KPC,6
+17,1,May 2018,Australia,KPC,1
+18,2,June 2018,Australia,KPC,2
+19,2,July 2018,Australia,KPC,2
+20,4,August 2018,Australia,KPC,4
+21,2,September 2018,Australia,KPC,2
+22,3,October 2018,Australia,KPC,3
+23,1,November 2018,Australia,KPC,1
+24,1,December 2018,Australia,KPC,1
+25,1,January 2019,Australia,KPC,1
+26,1,February 2019,Australia,KPC,1
+28,3,April 2019,Australia,KPC,3
+30,1,June 2019,Australia,KPC,1
+31,4,July 2019,Australia,KPC,4
+32,1,August 2019,Australia,KPC,1
+34,2,October 2019,Australia,KPC,2
+35,2,November 2019,Australia,KPC,2
+36,3,December 2019,Australia,KPC,3
+38,1,February 2020,Australia,KPC,1
+44,1,August 2020,Australia,KPC,1
+47,1,November 2020,Australia,KPC,1
+50,1,February 2021,Australia,KPC,1
+52,3,April 2021,Australia,KPC,3
+53,1,May 2021,Australia,KPC,1
+56,1,August 2021,Australia,KPC,1
+57,1,September 2021,Australia,KPC,1
+59,2,November 2021,Australia,KPC,2
+63,1,March 2022,Australia,KPC,1
+65,1,May 2022,Australia,KPC,1
+67,1,July 2022,Australia,KPC,1
+68,2,August 2022,Australia,KPC,2
+70,2,October 2022,Australia,KPC,2
+71,4,November 2022,Australia,KPC,4
+72,2,December 2022,Australia,KPC,2
+74,3,February 2023,Australia,KPC,3
+75,3,March 2023,Australia,KPC,3
+76,2,April 2023,Australia,KPC,2
+77,1,May 2023,Australia,KPC,1
+78,2,June 2023,Australia,KPC,2
+79,2,July 2023,Australia,KPC,2
+80,2,August 2023,Australia,KPC,2
+81,1,September 2023,Australia,KPC,1
+82,1,October 2023,Australia,KPC,1
+84,2,December 2023,Australia,KPC,2
+86,2,February 2024,Australia,KPC,2
+87,1,March 2024,Australia,KPC,1
+88,3,April 2024,Australia,KPC,3
+89,3,May 2024,Australia,KPC,3
+90,4,June 2024,Australia,KPC,4
+91,2,July 2024,Australia,KPC,2
+92,3,August 2024,Australia,KPC,3
+93,3,September 2024,Australia,KPC,3
+94,3,October 2024,Australia,KPC,3
+95,3,November 2024,Australia,KPC,3
+96,2,December 2024,Australia,KPC,2
+97,5,January 2025,Australia,KPC,5
+98,4,February 2025,Australia,KPC,4
+99,1,March 2025,Australia,KPC,1
+100,3,April 2025,Australia,KPC,3
+101,4,May 2025,Australia,KPC,4
+102,2,June 2025,Australia,KPC,2
+103,2,July 2025,Australia,KPC,2
+104,1,August 2025,Australia,KPC,1
+105,3,September 2025,Australia,KPC,3
+82,2,October 2023,Australia,"KPC, NDM",2
+92,5,August 2024,Australia,"KPC, NDM",5
+97,1,January 2025,Australia,"KPC, NDM",1
+73,1,January 2023,Australia,"KPC, NDM, OXA-48-like",1
+80,1,August 2023,Australia,"KPC, NDM, OXA-48-like",1
+81,1,September 2023,Australia,"KPC, NDM, OXA-48-like",1
+94,1,October 2024,Australia,"KPC, NDM, OXA-48-like",1
+76,1,April 2023,Australia,"KPC, NDM, OXA-48-like, rmtB",1
+80,1,August 2023,Australia,"KPC, NDM, OXA-48-like, rmtB",1
+101,1,May 2025,Australia,"KPC, NDM, OXA-48-like, rmtF, rmtB",1
+12,1,December 2017,Australia,"KPC, NDM, rmtB",1
+105,1,September 2025,Australia,"KPC, NDM, rmtB",1
+19,1,July 2018,Australia,"KPC, OXA-48-like",1
+102,1,June 2025,Australia,"KPC, OXA-48-like, armA",1
+103,1,July 2025,Australia,"KPC, OXA-48-like, armA",1
+5,1,May 2017,Australia,"KPC, rmtB",1
+62,1,February 2022,Australia,"KPC, rmtB",1
+77,1,May 2023,Australia,"KPC, rmtB",1
+95,1,November 2024,Australia,"KPC, rmtB",1
+96,2,December 2024,Australia,"KPC, rmtB",2
+104,1,August 2025,Australia,"KPC, rmtB",1
+25,1,January 2019,Australia,MCR,1
+30,1,June 2019,Australia,MCR,1
+36,1,December 2019,Australia,MCR,1
+69,1,September 2022,Australia,MCR,1
+80,1,August 2023,Australia,MCR,1
+1,6,January 2017,Australia,NDM,6
+2,4,February 2017,Australia,NDM,4
+3,3,March 2017,Australia,NDM,3
+4,8,April 2017,Australia,NDM,8
+5,5,May 2017,Australia,NDM,5
+6,3,June 2017,Australia,NDM,3
+7,13,July 2017,Australia,NDM,13
+8,5,August 2017,Australia,NDM,5
+9,5,September 2017,Australia,NDM,5
+10,6,October 2017,Australia,NDM,6
+11,6,November 2017,Australia,NDM,6
+12,6,December 2017,Australia,NDM,6
+13,7,January 2018,Australia,NDM,7
+14,13,February 2018,Australia,NDM,13
+15,9,March 2018,Australia,NDM,9
+16,11,April 2018,Australia,NDM,11
+17,16,May 2018,Australia,NDM,16
+18,7,June 2018,Australia,NDM,7
+19,3,July 2018,Australia,NDM,3
+20,7,August 2018,Australia,NDM,7
+21,9,September 2018,Australia,NDM,9
+22,9,October 2018,Australia,NDM,9
+23,12,November 2018,Australia,NDM,12
+24,16,December 2018,Australia,NDM,16
+25,17,January 2019,Australia,NDM,17
+26,9,February 2019,Australia,NDM,9
+27,13,March 2019,Australia,NDM,13
+28,12,April 2019,Australia,NDM,12
+29,22,May 2019,Australia,NDM,22
+30,14,June 2019,Australia,NDM,14
+31,15,July 2019,Australia,NDM,15
+32,21,August 2019,Australia,NDM,21
+33,19,September 2019,Australia,NDM,19
+34,24,October 2019,Australia,NDM,24
+35,28,November 2019,Australia,NDM,28
+36,10,December 2019,Australia,NDM,10
+37,12,January 2020,Australia,NDM,12
+38,20,February 2020,Australia,NDM,20
+39,16,March 2020,Australia,NDM,16
+40,8,April 2020,Australia,NDM,8
+41,9,May 2020,Australia,NDM,9
+42,14,June 2020,Australia,NDM,14
+43,9,July 2020,Australia,NDM,9
+44,8,August 2020,Australia,NDM,8
+45,8,September 2020,Australia,NDM,8
+46,3,October 2020,Australia,NDM,3
+47,10,November 2020,Australia,NDM,10
+48,17,December 2020,Australia,NDM,17
+49,13,January 2021,Australia,NDM,13
+50,9,February 2021,Australia,NDM,9
+51,23,March 2021,Australia,NDM,23
+52,9,April 2021,Australia,NDM,9
+53,14,May 2021,Australia,NDM,14
+54,17,June 2021,Australia,NDM,17
+55,14,July 2021,Australia,NDM,14
+56,11,August 2021,Australia,NDM,11
+57,8,September 2021,Australia,NDM,8
+58,11,October 2021,Australia,NDM,11
+59,5,November 2021,Australia,NDM,5
+60,6,December 2021,Australia,NDM,6
+61,7,January 2022,Australia,NDM,7
+62,19,February 2022,Australia,NDM,19
+63,13,March 2022,Australia,NDM,13
+64,20,April 2022,Australia,NDM,20
+65,25,May 2022,Australia,NDM,25
+66,28,June 2022,Australia,NDM,28
+67,21,July 2022,Australia,NDM,21
+68,17,August 2022,Australia,NDM,17
+69,30,September 2022,Australia,NDM,30
+70,23,October 2022,Australia,NDM,23
+71,14,November 2022,Australia,NDM,14
+72,18,December 2022,Australia,NDM,18
+73,24,January 2023,Australia,NDM,24
+74,18,February 2023,Australia,NDM,18
+75,23,March 2023,Australia,NDM,23
+76,22,April 2023,Australia,NDM,22
+77,34,May 2023,Australia,NDM,34
+78,21,June 2023,Australia,NDM,21
+79,29,July 2023,Australia,NDM,29
+80,34,August 2023,Australia,NDM,34
+81,42,September 2023,Australia,NDM,42
+82,27,October 2023,Australia,NDM,27
+83,45,November 2023,Australia,NDM,45
+84,39,December 2023,Australia,NDM,39
+85,41,January 2024,Australia,NDM,41
+86,53,February 2024,Australia,NDM,53
+87,47,March 2024,Australia,NDM,47
+88,45,April 2024,Australia,NDM,45
+89,51,May 2024,Australia,NDM,51
+90,48,June 2024,Australia,NDM,48
+91,43,July 2024,Australia,NDM,43
+92,39,August 2024,Australia,NDM,39
+93,48,September 2024,Australia,NDM,48
+94,46,October 2024,Australia,NDM,46
+95,28,November 2024,Australia,NDM,28
+96,49,December 2024,Australia,NDM,49
+97,55,January 2025,Australia,NDM,55
+98,59,February 2025,Australia,NDM,59
+99,70,March 2025,Australia,NDM,70
+100,69,April 2025,Australia,NDM,69
+101,51,May 2025,Australia,NDM,51
+102,46,June 2025,Australia,NDM,46
+103,45,July 2025,Australia,NDM,45
+104,39,August 2025,Australia,NDM,39
+105,40,September 2025,Australia,NDM,40
+75,1,March 2023,Australia,"NDM, MCR",1
+93,1,September 2024,Australia,"NDM, MCR",1
+96,1,December 2024,Australia,"NDM, MCR",1
+102,1,June 2025,Australia,"NDM, MCR",1
+3,3,March 2017,Australia,"NDM, OXA-48-like",3
+4,3,April 2017,Australia,"NDM, OXA-48-like",3
+5,3,May 2017,Australia,"NDM, OXA-48-like",3
+10,1,October 2017,Australia,"NDM, OXA-48-like",1
+12,1,December 2017,Australia,"NDM, OXA-48-like",1
+18,2,June 2018,Australia,"NDM, OXA-48-like",2
+19,1,July 2018,Australia,"NDM, OXA-48-like",1
+20,2,August 2018,Australia,"NDM, OXA-48-like",2
+21,1,September 2018,Australia,"NDM, OXA-48-like",1
+23,2,November 2018,Australia,"NDM, OXA-48-like",2
+25,3,January 2019,Australia,"NDM, OXA-48-like",3
+26,2,February 2019,Australia,"NDM, OXA-48-like",2
+27,2,March 2019,Australia,"NDM, OXA-48-like",2
+28,1,April 2019,Australia,"NDM, OXA-48-like",1
+31,1,July 2019,Australia,"NDM, OXA-48-like",1
+32,1,August 2019,Australia,"NDM, OXA-48-like",1
+33,1,September 2019,Australia,"NDM, OXA-48-like",1
+34,1,October 2019,Australia,"NDM, OXA-48-like",1
+38,2,February 2020,Australia,"NDM, OXA-48-like",2
+39,1,March 2020,Australia,"NDM, OXA-48-like",1
+42,2,June 2020,Australia,"NDM, OXA-48-like",2
+44,1,August 2020,Australia,"NDM, OXA-48-like",1
+45,2,September 2020,Australia,"NDM, OXA-48-like",2
+49,1,January 2021,Australia,"NDM, OXA-48-like",1
+50,1,February 2021,Australia,"NDM, OXA-48-like",1
+51,1,March 2021,Australia,"NDM, OXA-48-like",1
+55,1,July 2021,Australia,"NDM, OXA-48-like",1
+59,1,November 2021,Australia,"NDM, OXA-48-like",1
+61,1,January 2022,Australia,"NDM, OXA-48-like",1
+62,1,February 2022,Australia,"NDM, OXA-48-like",1
+63,2,March 2022,Australia,"NDM, OXA-48-like",2
+64,3,April 2022,Australia,"NDM, OXA-48-like",3
+65,2,May 2022,Australia,"NDM, OXA-48-like",2
+67,3,July 2022,Australia,"NDM, OXA-48-like",3
+68,2,August 2022,Australia,"NDM, OXA-48-like",2
+69,2,September 2022,Australia,"NDM, OXA-48-like",2
+70,2,October 2022,Australia,"NDM, OXA-48-like",2
+71,1,November 2022,Australia,"NDM, OXA-48-like",1
+72,3,December 2022,Australia,"NDM, OXA-48-like",3
+73,2,January 2023,Australia,"NDM, OXA-48-like",2
+74,4,February 2023,Australia,"NDM, OXA-48-like",4
+75,6,March 2023,Australia,"NDM, OXA-48-like",6
+76,4,April 2023,Australia,"NDM, OXA-48-like",4
+77,2,May 2023,Australia,"NDM, OXA-48-like",2
+79,7,July 2023,Australia,"NDM, OXA-48-like",7
+80,3,August 2023,Australia,"NDM, OXA-48-like",3
+81,2,September 2023,Australia,"NDM, OXA-48-like",2
+82,1,October 2023,Australia,"NDM, OXA-48-like",1
+83,6,November 2023,Australia,"NDM, OXA-48-like",6
+84,1,December 2023,Australia,"NDM, OXA-48-like",1
+85,3,January 2024,Australia,"NDM, OXA-48-like",3
+86,2,February 2024,Australia,"NDM, OXA-48-like",2
+87,2,March 2024,Australia,"NDM, OXA-48-like",2
+89,1,May 2024,Australia,"NDM, OXA-48-like",1
+90,1,June 2024,Australia,"NDM, OXA-48-like",1
+91,1,July 2024,Australia,"NDM, OXA-48-like",1
+92,3,August 2024,Australia,"NDM, OXA-48-like",3
+93,2,September 2024,Australia,"NDM, OXA-48-like",2
+94,5,October 2024,Australia,"NDM, OXA-48-like",5
+95,2,November 2024,Australia,"NDM, OXA-48-like",2
+96,3,December 2024,Australia,"NDM, OXA-48-like",3
+97,6,January 2025,Australia,"NDM, OXA-48-like",6
+98,6,February 2025,Australia,"NDM, OXA-48-like",6
+99,6,March 2025,Australia,"NDM, OXA-48-like",6
+100,2,April 2025,Australia,"NDM, OXA-48-like",2
+101,4,May 2025,Australia,"NDM, OXA-48-like",4
+102,2,June 2025,Australia,"NDM, OXA-48-like",2
+103,3,July 2025,Australia,"NDM, OXA-48-like",3
+104,4,August 2025,Australia,"NDM, OXA-48-like",4
+105,4,September 2025,Australia,"NDM, OXA-48-like",4
+5,1,May 2017,Australia,"NDM, OXA-48-like, armA",1
+9,1,September 2017,Australia,"NDM, OXA-48-like, armA",1
+11,1,November 2017,Australia,"NDM, OXA-48-like, armA",1
+27,1,March 2019,Australia,"NDM, OXA-48-like, armA",1
+39,1,March 2020,Australia,"NDM, OXA-48-like, armA",1
+67,1,July 2022,Australia,"NDM, OXA-48-like, armA",1
+73,1,January 2023,Australia,"NDM, OXA-48-like, armA",1
+79,2,July 2023,Australia,"NDM, OXA-48-like, armA",2
+80,1,August 2023,Australia,"NDM, OXA-48-like, armA",1
+82,1,October 2023,Australia,"NDM, OXA-48-like, armA",1
+83,3,November 2023,Australia,"NDM, OXA-48-like, armA",3
+84,1,December 2023,Australia,"NDM, OXA-48-like, armA",1
+86,1,February 2024,Australia,"NDM, OXA-48-like, armA",1
+93,1,September 2024,Australia,"NDM, OXA-48-like, armA",1
+98,1,February 2025,Australia,"NDM, OXA-48-like, armA",1
+101,1,May 2025,Australia,"NDM, OXA-48-like, armA",1
+21,1,September 2018,Australia,"NDM, OXA-48-like, armA, rmtB",1
+95,1,November 2024,Australia,"NDM, OXA-48-like, armA, rmtB",1
+97,1,January 2025,Australia,"NDM, OXA-48-like, armA, rmtB",1
+103,1,July 2025,Australia,"NDM, OXA-48-like, armA, rmtB",1
+8,1,August 2017,Australia,"NDM, OXA-48-like, rmtB",1
+9,1,September 2017,Australia,"NDM, OXA-48-like, rmtB",1
+14,1,February 2018,Australia,"NDM, OXA-48-like, rmtB",1
+17,2,May 2018,Australia,"NDM, OXA-48-like, rmtB",2
+26,2,February 2019,Australia,"NDM, OXA-48-like, rmtB",2
+30,1,June 2019,Australia,"NDM, OXA-48-like, rmtB",1
+33,1,September 2019,Australia,"NDM, OXA-48-like, rmtB",1
+35,1,November 2019,Australia,"NDM, OXA-48-like, rmtB",1
+36,4,December 2019,Australia,"NDM, OXA-48-like, rmtB",4
+37,1,January 2020,Australia,"NDM, OXA-48-like, rmtB",1
+49,1,January 2021,Australia,"NDM, OXA-48-like, rmtB",1
+65,1,May 2022,Australia,"NDM, OXA-48-like, rmtB",1
+67,4,July 2022,Australia,"NDM, OXA-48-like, rmtB",4
+68,1,August 2022,Australia,"NDM, OXA-48-like, rmtB",1
+69,2,September 2022,Australia,"NDM, OXA-48-like, rmtB",2
+71,3,November 2022,Australia,"NDM, OXA-48-like, rmtB",3
+72,1,December 2022,Australia,"NDM, OXA-48-like, rmtB",1
+73,1,January 2023,Australia,"NDM, OXA-48-like, rmtB",1
+74,3,February 2023,Australia,"NDM, OXA-48-like, rmtB",3
+76,2,April 2023,Australia,"NDM, OXA-48-like, rmtB",2
+77,1,May 2023,Australia,"NDM, OXA-48-like, rmtB",1
+78,1,June 2023,Australia,"NDM, OXA-48-like, rmtB",1
+81,2,September 2023,Australia,"NDM, OXA-48-like, rmtB",2
+82,2,October 2023,Australia,"NDM, OXA-48-like, rmtB",2
+83,1,November 2023,Australia,"NDM, OXA-48-like, rmtB",1
+85,1,January 2024,Australia,"NDM, OXA-48-like, rmtB",1
+86,4,February 2024,Australia,"NDM, OXA-48-like, rmtB",4
+87,2,March 2024,Australia,"NDM, OXA-48-like, rmtB",2
+88,2,April 2024,Australia,"NDM, OXA-48-like, rmtB",2
+89,1,May 2024,Australia,"NDM, OXA-48-like, rmtB",1
+90,1,June 2024,Australia,"NDM, OXA-48-like, rmtB",1
+94,2,October 2024,Australia,"NDM, OXA-48-like, rmtB",2
+95,4,November 2024,Australia,"NDM, OXA-48-like, rmtB",4
+97,3,January 2025,Australia,"NDM, OXA-48-like, rmtB",3
+99,4,March 2025,Australia,"NDM, OXA-48-like, rmtB",4
+100,1,April 2025,Australia,"NDM, OXA-48-like, rmtB",1
+101,3,May 2025,Australia,"NDM, OXA-48-like, rmtB",3
+103,1,July 2025,Australia,"NDM, OXA-48-like, rmtB",1
+104,2,August 2025,Australia,"NDM, OXA-48-like, rmtB",2
+105,2,September 2025,Australia,"NDM, OXA-48-like, rmtB",2
+74,1,February 2023,Australia,"NDM, OXA-48-like, rmtB, rmtF",1
+82,2,October 2023,Australia,"NDM, OXA-48-like, rmtB, rmtF",2
+89,1,May 2024,Australia,"NDM, OXA-48-like, rmtB, rmtF",1
+90,1,June 2024,Australia,"NDM, OXA-48-like, rmtB, rmtF",1
+97,1,January 2025,Australia,"NDM, OXA-48-like, rmtB, rmtF",1
+102,1,June 2025,Australia,"NDM, OXA-48-like, rmtB, rmtF",1
+105,1,September 2025,Australia,"NDM, OXA-48-like, rmtB, rmtF",1
+12,1,December 2017,Australia,"NDM, OXA-48-like, rmtC",1
+37,1,January 2020,Australia,"NDM, OXA-48-like, rmtC",1
+64,1,April 2022,Australia,"NDM, OXA-48-like, rmtC",1
+69,1,September 2022,Australia,"NDM, OXA-48-like, rmtC",1
+83,2,November 2023,Australia,"NDM, OXA-48-like, rmtC",2
+98,1,February 2025,Australia,"NDM, OXA-48-like, rmtC",1
+77,1,May 2023,Australia,"NDM, OXA-48-like, rmtF",1
+84,1,December 2023,Australia,"NDM, OXA-48-like, rmtF",1
+87,1,March 2024,Australia,"NDM, OXA-48-like, rmtF",1
+95,1,November 2024,Australia,"NDM, OXA-48-like, rmtF",1
+96,1,December 2024,Australia,"NDM, OXA-48-like, rmtF",1
+97,2,January 2025,Australia,"NDM, OXA-48-like, rmtF",2
+102,1,June 2025,Australia,"NDM, OXA-48-like, rmtF",1
+104,1,August 2025,Australia,"NDM, OXA-48-like, rmtF",1
+105,1,September 2025,Australia,"NDM, OXA-48-like, rmtF",1
+9,1,September 2017,Australia,"NDM, VIM",1
+81,2,September 2023,Australia,"NDM, VIM",2
+18,2,June 2018,Australia,"NDM, armA",2
+26,1,February 2019,Australia,"NDM, armA",1
+30,1,June 2019,Australia,"NDM, armA",1
+32,2,August 2019,Australia,"NDM, armA",2
+38,2,February 2020,Australia,"NDM, armA",2
+43,2,July 2020,Australia,"NDM, armA",2
+45,2,September 2020,Australia,"NDM, armA",2
+50,2,February 2021,Australia,"NDM, armA",2
+55,1,July 2021,Australia,"NDM, armA",1
+78,1,June 2023,Australia,"NDM, armA",1
+82,2,October 2023,Australia,"NDM, armA",2
+84,1,December 2023,Australia,"NDM, armA",1
+85,1,January 2024,Australia,"NDM, armA",1
+86,2,February 2024,Australia,"NDM, armA",2
+95,1,November 2024,Australia,"NDM, armA",1
+97,1,January 2025,Australia,"NDM, armA",1
+98,2,February 2025,Australia,"NDM, armA",2
+104,1,August 2025,Australia,"NDM, armA",1
+65,1,May 2022,Australia,"NDM, armA, rmtF",1
+3,1,March 2017,Australia,"NDM, rmtB",1
+4,1,April 2017,Australia,"NDM, rmtB",1
+5,1,May 2017,Australia,"NDM, rmtB",1
+6,2,June 2017,Australia,"NDM, rmtB",2
+7,2,July 2017,Australia,"NDM, rmtB",2
+8,1,August 2017,Australia,"NDM, rmtB",1
+10,1,October 2017,Australia,"NDM, rmtB",1
+11,2,November 2017,Australia,"NDM, rmtB",2
+13,1,January 2018,Australia,"NDM, rmtB",1
+14,1,February 2018,Australia,"NDM, rmtB",1
+15,1,March 2018,Australia,"NDM, rmtB",1
+17,3,May 2018,Australia,"NDM, rmtB",3
+19,1,July 2018,Australia,"NDM, rmtB",1
+20,2,August 2018,Australia,"NDM, rmtB",2
+21,4,September 2018,Australia,"NDM, rmtB",4
+22,1,October 2018,Australia,"NDM, rmtB",1
+23,3,November 2018,Australia,"NDM, rmtB",3
+24,1,December 2018,Australia,"NDM, rmtB",1
+25,2,January 2019,Australia,"NDM, rmtB",2
+26,3,February 2019,Australia,"NDM, rmtB",3
+27,1,March 2019,Australia,"NDM, rmtB",1
+28,2,April 2019,Australia,"NDM, rmtB",2
+29,1,May 2019,Australia,"NDM, rmtB",1
+33,1,September 2019,Australia,"NDM, rmtB",1
+35,1,November 2019,Australia,"NDM, rmtB",1
+36,2,December 2019,Australia,"NDM, rmtB",2
+38,2,February 2020,Australia,"NDM, rmtB",2
+39,4,March 2020,Australia,"NDM, rmtB",4
+40,2,April 2020,Australia,"NDM, rmtB",2
+41,2,May 2020,Australia,"NDM, rmtB",2
+42,1,June 2020,Australia,"NDM, rmtB",1
+46,1,October 2020,Australia,"NDM, rmtB",1
+48,1,December 2020,Australia,"NDM, rmtB",1
+49,1,January 2021,Australia,"NDM, rmtB",1
+50,1,February 2021,Australia,"NDM, rmtB",1
+52,1,April 2021,Australia,"NDM, rmtB",1
+61,1,January 2022,Australia,"NDM, rmtB",1
+65,1,May 2022,Australia,"NDM, rmtB",1
+66,1,June 2022,Australia,"NDM, rmtB",1
+67,3,July 2022,Australia,"NDM, rmtB",3
+68,1,August 2022,Australia,"NDM, rmtB",1
+69,2,September 2022,Australia,"NDM, rmtB",2
+71,3,November 2022,Australia,"NDM, rmtB",3
+72,3,December 2022,Australia,"NDM, rmtB",3
+73,2,January 2023,Australia,"NDM, rmtB",2
+74,5,February 2023,Australia,"NDM, rmtB",5
+75,2,March 2023,Australia,"NDM, rmtB",2
+76,3,April 2023,Australia,"NDM, rmtB",3
+77,8,May 2023,Australia,"NDM, rmtB",8
+78,3,June 2023,Australia,"NDM, rmtB",3
+79,3,July 2023,Australia,"NDM, rmtB",3
+80,7,August 2023,Australia,"NDM, rmtB",7
+81,1,September 2023,Australia,"NDM, rmtB",1
+82,5,October 2023,Australia,"NDM, rmtB",5
+83,1,November 2023,Australia,"NDM, rmtB",1
+84,4,December 2023,Australia,"NDM, rmtB",4
+85,5,January 2024,Australia,"NDM, rmtB",5
+86,3,February 2024,Australia,"NDM, rmtB",3
+87,4,March 2024,Australia,"NDM, rmtB",4
+88,4,April 2024,Australia,"NDM, rmtB",4
+89,4,May 2024,Australia,"NDM, rmtB",4
+90,3,June 2024,Australia,"NDM, rmtB",3
+91,5,July 2024,Australia,"NDM, rmtB",5
+92,5,August 2024,Australia,"NDM, rmtB",5
+93,2,September 2024,Australia,"NDM, rmtB",2
+94,4,October 2024,Australia,"NDM, rmtB",4
+95,5,November 2024,Australia,"NDM, rmtB",5
+96,3,December 2024,Australia,"NDM, rmtB",3
+97,1,January 2025,Australia,"NDM, rmtB",1
+98,7,February 2025,Australia,"NDM, rmtB",7
+99,7,March 2025,Australia,"NDM, rmtB",7
+100,3,April 2025,Australia,"NDM, rmtB",3
+101,6,May 2025,Australia,"NDM, rmtB",6
+102,1,June 2025,Australia,"NDM, rmtB",1
+103,3,July 2025,Australia,"NDM, rmtB",3
+104,4,August 2025,Australia,"NDM, rmtB",4
+12,1,December 2017,Australia,"NDM, rmtB, rmtC",1
+73,1,January 2023,Australia,"NDM, rmtB, rmtF",1
+91,1,July 2024,Australia,"NDM, rmtB, rmtF",1
+94,1,October 2024,Australia,"NDM, rmtB, rmtF",1
+1,2,January 2017,Australia,"NDM, rmtC",2
+4,1,April 2017,Australia,"NDM, rmtC",1
+7,1,July 2017,Australia,"NDM, rmtC",1
+10,1,October 2017,Australia,"NDM, rmtC",1
+11,1,November 2017,Australia,"NDM, rmtC",1
+12,1,December 2017,Australia,"NDM, rmtC",1
+19,1,July 2018,Australia,"NDM, rmtC",1
+22,1,October 2018,Australia,"NDM, rmtC",1
+23,1,November 2018,Australia,"NDM, rmtC",1
+25,2,January 2019,Australia,"NDM, rmtC",2
+29,1,May 2019,Australia,"NDM, rmtC",1
+38,1,February 2020,Australia,"NDM, rmtC",1
+41,1,May 2020,Australia,"NDM, rmtC",1
+44,1,August 2020,Australia,"NDM, rmtC",1
+48,1,December 2020,Australia,"NDM, rmtC",1
+75,1,March 2023,Australia,"NDM, rmtC",1
+76,1,April 2023,Australia,"NDM, rmtC",1
+80,1,August 2023,Australia,"NDM, rmtC",1
+81,1,September 2023,Australia,"NDM, rmtC",1
+82,3,October 2023,Australia,"NDM, rmtC",3
+88,1,April 2024,Australia,"NDM, rmtC",1
+90,1,June 2024,Australia,"NDM, rmtC",1
+95,1,November 2024,Australia,"NDM, rmtC",1
+96,1,December 2024,Australia,"NDM, rmtC",1
+97,1,January 2025,Australia,"NDM, rmtC",1
+100,1,April 2025,Australia,"NDM, rmtC",1
+6,1,June 2017,Australia,"NDM, rmtF",1
+17,1,May 2018,Australia,"NDM, rmtF",1
+64,1,April 2022,Australia,"NDM, rmtF",1
+70,1,October 2022,Australia,"NDM, rmtF",1
+83,1,November 2023,Australia,"NDM, rmtF",1
+87,2,March 2024,Australia,"NDM, rmtF",2
+88,1,April 2024,Australia,"NDM, rmtF",1
+93,2,September 2024,Australia,"NDM, rmtF",2
+94,1,October 2024,Australia,"NDM, rmtF",1
+98,1,February 2025,Australia,"NDM, rmtF",1
+100,2,April 2025,Australia,"NDM, rmtF",2
+103,1,July 2025,Australia,"NDM, rmtF",1
+4,1,April 2017,Australia,OXA-23-like,1
+16,1,April 2018,Australia,OXA-23-like,1
+19,1,July 2018,Australia,OXA-23-like,1
+26,1,February 2019,Australia,OXA-23-like,1
+32,1,August 2019,Australia,OXA-23-like,1
+34,2,October 2019,Australia,OXA-23-like,2
+38,1,February 2020,Australia,OXA-23-like,1
+42,1,June 2020,Australia,OXA-23-like,1
+44,1,August 2020,Australia,OXA-23-like,1
+45,1,September 2020,Australia,OXA-23-like,1
+50,1,February 2021,Australia,OXA-23-like,1
+52,1,April 2021,Australia,OXA-23-like,1
+54,2,June 2021,Australia,OXA-23-like,2
+55,1,July 2021,Australia,OXA-23-like,1
+57,1,September 2021,Australia,OXA-23-like,1
+58,1,October 2021,Australia,OXA-23-like,1
+66,1,June 2022,Australia,OXA-23-like,1
+70,1,October 2022,Australia,OXA-23-like,1
+73,1,January 2023,Australia,OXA-23-like,1
+75,1,March 2023,Australia,OXA-23-like,1
+76,2,April 2023,Australia,OXA-23-like,2
+78,2,June 2023,Australia,OXA-23-like,2
+79,1,July 2023,Australia,OXA-23-like,1
+87,1,March 2024,Australia,OXA-23-like,1
+88,2,April 2024,Australia,OXA-23-like,2
+89,1,May 2024,Australia,OXA-23-like,1
+90,3,June 2024,Australia,OXA-23-like,3
+91,2,July 2024,Australia,OXA-23-like,2
+92,1,August 2024,Australia,OXA-23-like,1
+94,1,October 2024,Australia,OXA-23-like,1
+97,2,January 2025,Australia,OXA-23-like,2
+98,1,February 2025,Australia,OXA-23-like,1
+104,2,August 2025,Australia,OXA-23-like,2
+1,3,January 2017,Australia,OXA-48-like,3
+2,5,February 2017,Australia,OXA-48-like,5
+3,3,March 2017,Australia,OXA-48-like,3
+4,2,April 2017,Australia,OXA-48-like,2
+5,21,May 2017,Australia,OXA-48-like,21
+6,54,June 2017,Australia,OXA-48-like,54
+7,10,July 2017,Australia,OXA-48-like,10
+8,5,August 2017,Australia,OXA-48-like,5
+9,3,September 2017,Australia,OXA-48-like,3
+10,5,October 2017,Australia,OXA-48-like,5
+11,2,November 2017,Australia,OXA-48-like,2
+12,7,December 2017,Australia,OXA-48-like,7
+13,8,January 2018,Australia,OXA-48-like,8
+14,3,February 2018,Australia,OXA-48-like,3
+15,8,March 2018,Australia,OXA-48-like,8
+16,6,April 2018,Australia,OXA-48-like,6
+17,5,May 2018,Australia,OXA-48-like,5
+18,8,June 2018,Australia,OXA-48-like,8
+19,4,July 2018,Australia,OXA-48-like,4
+20,7,August 2018,Australia,OXA-48-like,7
+21,4,September 2018,Australia,OXA-48-like,4
+22,5,October 2018,Australia,OXA-48-like,5
+23,4,November 2018,Australia,OXA-48-like,4
+24,6,December 2018,Australia,OXA-48-like,6
+25,6,January 2019,Australia,OXA-48-like,6
+26,3,February 2019,Australia,OXA-48-like,3
+27,6,March 2019,Australia,OXA-48-like,6
+28,2,April 2019,Australia,OXA-48-like,2
+29,6,May 2019,Australia,OXA-48-like,6
+30,10,June 2019,Australia,OXA-48-like,10
+31,8,July 2019,Australia,OXA-48-like,8
+32,12,August 2019,Australia,OXA-48-like,12
+33,11,September 2019,Australia,OXA-48-like,11
+34,8,October 2019,Australia,OXA-48-like,8
+35,6,November 2019,Australia,OXA-48-like,6
+36,7,December 2019,Australia,OXA-48-like,7
+37,10,January 2020,Australia,OXA-48-like,10
+38,6,February 2020,Australia,OXA-48-like,6
+39,4,March 2020,Australia,OXA-48-like,4
+40,4,April 2020,Australia,OXA-48-like,4
+41,3,May 2020,Australia,OXA-48-like,3
+42,10,June 2020,Australia,OXA-48-like,10
+43,2,July 2020,Australia,OXA-48-like,2
+44,2,August 2020,Australia,OXA-48-like,2
+45,5,September 2020,Australia,OXA-48-like,5
+46,3,October 2020,Australia,OXA-48-like,3
+47,4,November 2020,Australia,OXA-48-like,4
+48,3,December 2020,Australia,OXA-48-like,3
+50,3,February 2021,Australia,OXA-48-like,3
+51,2,March 2021,Australia,OXA-48-like,2
+52,4,April 2021,Australia,OXA-48-like,4
+53,8,May 2021,Australia,OXA-48-like,8
+54,3,June 2021,Australia,OXA-48-like,3
+55,2,July 2021,Australia,OXA-48-like,2
+56,5,August 2021,Australia,OXA-48-like,5
+57,2,September 2021,Australia,OXA-48-like,2
+58,4,October 2021,Australia,OXA-48-like,4
+59,2,November 2021,Australia,OXA-48-like,2
+60,6,December 2021,Australia,OXA-48-like,6
+61,1,January 2022,Australia,OXA-48-like,1
+62,6,February 2022,Australia,OXA-48-like,6
+63,4,March 2022,Australia,OXA-48-like,4
+64,5,April 2022,Australia,OXA-48-like,5
+65,5,May 2022,Australia,OXA-48-like,5
+66,2,June 2022,Australia,OXA-48-like,2
+67,7,July 2022,Australia,OXA-48-like,7
+68,6,August 2022,Australia,OXA-48-like,6
+69,7,September 2022,Australia,OXA-48-like,7
+70,5,October 2022,Australia,OXA-48-like,5
+71,7,November 2022,Australia,OXA-48-like,7
+72,7,December 2022,Australia,OXA-48-like,7
+73,8,January 2023,Australia,OXA-48-like,8
+74,13,February 2023,Australia,OXA-48-like,13
+75,9,March 2023,Australia,OXA-48-like,9
+76,12,April 2023,Australia,OXA-48-like,12
+77,11,May 2023,Australia,OXA-48-like,11
+78,14,June 2023,Australia,OXA-48-like,14
+79,25,July 2023,Australia,OXA-48-like,25
+80,28,August 2023,Australia,OXA-48-like,28
+81,28,September 2023,Australia,OXA-48-like,28
+82,19,October 2023,Australia,OXA-48-like,19
+83,11,November 2023,Australia,OXA-48-like,11
+84,10,December 2023,Australia,OXA-48-like,10
+85,18,January 2024,Australia,OXA-48-like,18
+86,11,February 2024,Australia,OXA-48-like,11
+87,15,March 2024,Australia,OXA-48-like,15
+88,15,April 2024,Australia,OXA-48-like,15
+89,13,May 2024,Australia,OXA-48-like,13
+90,17,June 2024,Australia,OXA-48-like,17
+91,18,July 2024,Australia,OXA-48-like,18
+92,12,August 2024,Australia,OXA-48-like,12
+93,19,September 2024,Australia,OXA-48-like,19
+94,23,October 2024,Australia,OXA-48-like,23
+95,17,November 2024,Australia,OXA-48-like,17
+96,16,December 2024,Australia,OXA-48-like,16
+97,21,January 2025,Australia,OXA-48-like,21
+98,16,February 2025,Australia,OXA-48-like,16
+99,30,March 2025,Australia,OXA-48-like,30
+100,20,April 2025,Australia,OXA-48-like,20
+101,21,May 2025,Australia,OXA-48-like,21
+102,16,June 2025,Australia,OXA-48-like,16
+103,10,July 2025,Australia,OXA-48-like,10
+104,19,August 2025,Australia,OXA-48-like,19
+105,22,September 2025,Australia,OXA-48-like,22
+71,1,November 2022,Australia,"OXA-48-like, MCR",1
+3,1,March 2017,Australia,"OXA-48-like, armA",1
+7,1,July 2017,Australia,"OXA-48-like, armA",1
+10,2,October 2017,Australia,"OXA-48-like, armA",2
+18,1,June 2018,Australia,"OXA-48-like, armA",1
+19,1,July 2018,Australia,"OXA-48-like, armA",1
+20,1,August 2018,Australia,"OXA-48-like, armA",1
+21,1,September 2018,Australia,"OXA-48-like, armA",1
+28,1,April 2019,Australia,"OXA-48-like, armA",1
+37,1,January 2020,Australia,"OXA-48-like, armA",1
+39,1,March 2020,Australia,"OXA-48-like, armA",1
+48,1,December 2020,Australia,"OXA-48-like, armA",1
+59,2,November 2021,Australia,"OXA-48-like, armA",2
+64,1,April 2022,Australia,"OXA-48-like, armA",1
+65,1,May 2022,Australia,"OXA-48-like, armA",1
+67,1,July 2022,Australia,"OXA-48-like, armA",1
+68,1,August 2022,Australia,"OXA-48-like, armA",1
+80,1,August 2023,Australia,"OXA-48-like, armA",1
+83,1,November 2023,Australia,"OXA-48-like, armA",1
+85,1,January 2024,Australia,"OXA-48-like, armA",1
+87,1,March 2024,Australia,"OXA-48-like, armA",1
+91,1,July 2024,Australia,"OXA-48-like, armA",1
+94,1,October 2024,Australia,"OXA-48-like, armA",1
+95,1,November 2024,Australia,"OXA-48-like, armA",1
+104,1,August 2025,Australia,"OXA-48-like, armA",1
+105,1,September 2025,Australia,"OXA-48-like, armA",1
+19,1,July 2018,Australia,"OXA-48-like, rmtB",1
+27,1,March 2019,Australia,"OXA-48-like, rmtB",1
+29,1,May 2019,Australia,"OXA-48-like, rmtB",1
+30,2,June 2019,Australia,"OXA-48-like, rmtB",2
+66,1,June 2022,Australia,"OXA-48-like, rmtB",1
+68,1,August 2022,Australia,"OXA-48-like, rmtB",1
+70,1,October 2022,Australia,"OXA-48-like, rmtB",1
+72,1,December 2022,Australia,"OXA-48-like, rmtB",1
+83,1,November 2023,Australia,"OXA-48-like, rmtB",1
+87,1,March 2024,Australia,"OXA-48-like, rmtB",1
+93,1,September 2024,Australia,"OXA-48-like, rmtB",1
+97,2,January 2025,Australia,"OXA-48-like, rmtB",2
+98,1,February 2025,Australia,"OXA-48-like, rmtB",1
+72,1,December 2022,Australia,"OXA-48-like, rmtB, rmtF",1
+87,1,March 2024,Australia,"OXA-48-like, rmtB, rmtF",1
+90,1,June 2024,Australia,"OXA-48-like, rmtB, rmtF",1
+4,1,April 2017,Australia,"OXA-48-like, rmtF",1
+9,1,September 2017,Australia,"OXA-48-like, rmtF",1
+27,1,March 2019,Australia,"OXA-48-like, rmtF",1
+28,2,April 2019,Australia,"OXA-48-like, rmtF",2
+29,1,May 2019,Australia,"OXA-48-like, rmtF",1
+30,2,June 2019,Australia,"OXA-48-like, rmtF",2
+39,1,March 2020,Australia,"OXA-48-like, rmtF",1
+41,1,May 2020,Australia,"OXA-48-like, rmtF",1
+47,1,November 2020,Australia,"OXA-48-like, rmtF",1
+51,1,March 2021,Australia,"OXA-48-like, rmtF",1
+52,1,April 2021,Australia,"OXA-48-like, rmtF",1
+66,1,June 2022,Australia,"OXA-48-like, rmtF",1
+70,1,October 2022,Australia,"OXA-48-like, rmtF",1
+71,1,November 2022,Australia,"OXA-48-like, rmtF",1
+74,1,February 2023,Australia,"OXA-48-like, rmtF",1
+76,1,April 2023,Australia,"OXA-48-like, rmtF",1
+77,1,May 2023,Australia,"OXA-48-like, rmtF",1
+78,2,June 2023,Australia,"OXA-48-like, rmtF",2
+79,2,July 2023,Australia,"OXA-48-like, rmtF",2
+85,1,January 2024,Australia,"OXA-48-like, rmtF",1
+89,2,May 2024,Australia,"OXA-48-like, rmtF",2
+97,1,January 2025,Australia,"OXA-48-like, rmtF",1
+101,1,May 2025,Australia,"OXA-48-like, rmtF",1
+105,1,September 2025,Australia,"OXA-48-like, rmtF",1
+22,1,October 2018,Australia,SME,1
+32,1,August 2019,Australia,SME,1
+40,1,April 2020,Australia,SME,1
+48,1,December 2020,Australia,SME,1
+60,1,December 2021,Australia,SME,1
+67,1,July 2022,Australia,SME,1
+80,1,August 2023,Australia,SME,1
+81,1,September 2023,Australia,SME,1
+91,1,July 2024,Australia,SME,1
+6,4,June 2017,Australia,VIM,4
+10,2,October 2017,Australia,VIM,2
+20,1,August 2018,Australia,VIM,1
+32,1,August 2019,Australia,VIM,1
+41,2,May 2020,Australia,VIM,2
+46,2,October 2020,Australia,VIM,2
+71,1,November 2022,Australia,VIM,1
+78,2,June 2023,Australia,VIM,2
+81,2,September 2023,Australia,VIM,2
+82,1,October 2023,Australia,VIM,1
+93,1,September 2024,Australia,VIM,1
+96,1,December 2024,Australia,VIM,1
+100,1,April 2025,Australia,VIM,1
+104,1,August 2025,Australia,VIM,1
+91,1,July 2024,Australia,"VIM, armA",1
+9,1,September 2017,Australia,"VIM, rmtB",1
+92,2,August 2024,Australia,"VIM, rmtB",2
+1,1,January 2017,Australia,armA,1
+3,1,March 2017,Australia,armA,1
+4,1,April 2017,Australia,armA,1
+5,1,May 2017,Australia,armA,1
+7,1,July 2017,Australia,armA,1
+10,2,October 2017,Australia,armA,2
+11,1,November 2017,Australia,armA,1
+19,1,July 2018,Australia,armA,1
+22,2,October 2018,Australia,armA,2
+26,1,February 2019,Australia,armA,1
+29,2,May 2019,Australia,armA,2
+34,1,October 2019,Australia,armA,1
+39,1,March 2020,Australia,armA,1
+49,1,January 2021,Australia,armA,1
+51,1,March 2021,Australia,armA,1
+52,1,April 2021,Australia,armA,1
+65,1,May 2022,Australia,armA,1
+67,1,July 2022,Australia,armA,1
+69,2,September 2022,Australia,armA,2
+71,1,November 2022,Australia,armA,1
+72,1,December 2022,Australia,armA,1
+73,1,January 2023,Australia,armA,1
+77,1,May 2023,Australia,armA,1
+79,1,July 2023,Australia,armA,1
+81,1,September 2023,Australia,armA,1
+83,1,November 2023,Australia,armA,1
+84,1,December 2023,Australia,armA,1
+86,1,February 2024,Australia,armA,1
+88,1,April 2024,Australia,armA,1
+89,1,May 2024,Australia,armA,1
+93,1,September 2024,Australia,armA,1
+96,1,December 2024,Australia,armA,1
+75,1,March 2023,Australia,"armA, NDM, rmtB",1
+78,1,June 2023,Australia,"armA, NDM, rmtB",1
+95,1,November 2024,Australia,"armA, NDM, rmtB",1
+105,1,September 2025,Australia,"armA, NDM, rmtB",1
+81,1,September 2023,Australia,"armA, NDM, rmtF",1
+3,2,March 2017,Australia,rmtB,2
+5,2,May 2017,Australia,rmtB,2
+7,1,July 2017,Australia,rmtB,1
+8,1,August 2017,Australia,rmtB,1
+9,1,September 2017,Australia,rmtB,1
+11,1,November 2017,Australia,rmtB,1
+12,1,December 2017,Australia,rmtB,1
+15,1,March 2018,Australia,rmtB,1
+16,1,April 2018,Australia,rmtB,1
+18,1,June 2018,Australia,rmtB,1
+19,1,July 2018,Australia,rmtB,1
+21,1,September 2018,Australia,rmtB,1
+26,1,February 2019,Australia,rmtB,1
+34,1,October 2019,Australia,rmtB,1
+36,1,December 2019,Australia,rmtB,1
+51,3,March 2021,Australia,rmtB,3
+59,1,November 2021,Australia,rmtB,1
+72,1,December 2022,Australia,rmtB,1
+73,1,January 2023,Australia,rmtB,1
+74,1,February 2023,Australia,rmtB,1
+78,2,June 2023,Australia,rmtB,2
+79,2,July 2023,Australia,rmtB,2
+80,1,August 2023,Australia,rmtB,1
+82,1,October 2023,Australia,rmtB,1
+87,2,March 2024,Australia,rmtB,2
+91,2,July 2024,Australia,rmtB,2
+92,1,August 2024,Australia,rmtB,1
+97,2,January 2025,Australia,rmtB,2
+101,1,May 2025,Australia,rmtB,1
+103,1,July 2025,Australia,rmtB,1
+105,1,September 2025,Australia,rmtB,1
+3,1,March 2017,Australia,rmtC,1
+11,1,November 2017,Australia,rmtC,1
+17,1,May 2018,Australia,rmtC,1
+20,1,August 2018,Australia,rmtC,1
+28,1,April 2019,Australia,rmtC,1
+56,1,August 2021,Australia,rmtC,1
+75,1,March 2023,Australia,rmtC,1
+86,1,February 2024,Australia,rmtC,1
+4,1,April 2017,Australia,rmtF,1
+7,1,July 2017,Australia,rmtF,1
+9,1,September 2017,Australia,rmtF,1
+11,1,November 2017,Australia,rmtF,1
+12,1,December 2017,Australia,rmtF,1
+43,1,July 2020,Australia,rmtF,1
+46,1,October 2020,Australia,rmtF,1
+47,1,November 2020,Australia,rmtF,1
+57,1,September 2021,Australia,rmtF,1
+63,1,March 2022,Australia,rmtF,1
+67,1,July 2022,Australia,rmtF,1
+69,1,September 2022,Australia,rmtF,1
+81,1,September 2023,Australia,rmtF,1
+94,1,October 2024,Australia,rmtF,1
+24,1,December 2018,New South Wales,IMI,1
+47,1,November 2020,New South Wales,IMI,1
+48,1,December 2020,New South Wales,IMI,1
+65,1,May 2022,New South Wales,IMI,1
+66,1,June 2022,New South Wales,IMI,1
+67,2,July 2022,New South Wales,IMI,2
+69,1,September 2022,New South Wales,IMI,1
+80,1,August 2023,New South Wales,IMI,1
+83,1,November 2023,New South Wales,IMI,1
+89,1,May 2024,New South Wales,IMI,1
+93,1,September 2024,New South Wales,IMI,1
+95,1,November 2024,New South Wales,IMI,1
+96,1,December 2024,New South Wales,IMI,1
+102,1,June 2025,New South Wales,IMI,1
+103,1,July 2025,New South Wales,IMI,1
+104,1,August 2025,New South Wales,IMI,1
+1,6,January 2017,New South Wales,IMP,6
+2,15,February 2017,New South Wales,IMP,15
+3,6,March 2017,New South Wales,IMP,6
+4,4,April 2017,New South Wales,IMP,4
+5,8,May 2017,New South Wales,IMP,8
+6,10,June 2017,New South Wales,IMP,10
+7,12,July 2017,New South Wales,IMP,12
+8,5,August 2017,New South Wales,IMP,5
+9,6,September 2017,New South Wales,IMP,6
+10,3,October 2017,New South Wales,IMP,3
+11,7,November 2017,New South Wales,IMP,7
+12,6,December 2017,New South Wales,IMP,6
+13,15,January 2018,New South Wales,IMP,15
+14,9,February 2018,New South Wales,IMP,9
+15,8,March 2018,New South Wales,IMP,8
+16,11,April 2018,New South Wales,IMP,11
+17,10,May 2018,New South Wales,IMP,10
+18,8,June 2018,New South Wales,IMP,8
+19,14,July 2018,New South Wales,IMP,14
+20,3,August 2018,New South Wales,IMP,3
+21,10,September 2018,New South Wales,IMP,10
+22,14,October 2018,New South Wales,IMP,14
+23,8,November 2018,New South Wales,IMP,8
+24,14,December 2018,New South Wales,IMP,14
+25,20,January 2019,New South Wales,IMP,20
+26,21,February 2019,New South Wales,IMP,21
+27,20,March 2019,New South Wales,IMP,20
+28,16,April 2019,New South Wales,IMP,16
+29,20,May 2019,New South Wales,IMP,20
+30,18,June 2019,New South Wales,IMP,18
+31,12,July 2019,New South Wales,IMP,12
+32,23,August 2019,New South Wales,IMP,23
+33,22,September 2019,New South Wales,IMP,22
+34,7,October 2019,New South Wales,IMP,7
+35,12,November 2019,New South Wales,IMP,12
+36,16,December 2019,New South Wales,IMP,16
+37,18,January 2020,New South Wales,IMP,18
+38,17,February 2020,New South Wales,IMP,17
+39,17,March 2020,New South Wales,IMP,17
+40,11,April 2020,New South Wales,IMP,11
+41,9,May 2020,New South Wales,IMP,9
+42,15,June 2020,New South Wales,IMP,15
+43,13,July 2020,New South Wales,IMP,13
+44,12,August 2020,New South Wales,IMP,12
+45,16,September 2020,New South Wales,IMP,16
+46,12,October 2020,New South Wales,IMP,12
+47,11,November 2020,New South Wales,IMP,11
+48,21,December 2020,New South Wales,IMP,21
+49,19,January 2021,New South Wales,IMP,19
+50,18,February 2021,New South Wales,IMP,18
+51,14,March 2021,New South Wales,IMP,14
+52,17,April 2021,New South Wales,IMP,17
+53,25,May 2021,New South Wales,IMP,25
+54,19,June 2021,New South Wales,IMP,19
+55,9,July 2021,New South Wales,IMP,9
+56,8,August 2021,New South Wales,IMP,8
+57,13,September 2021,New South Wales,IMP,13
+58,10,October 2021,New South Wales,IMP,10
+59,14,November 2021,New South Wales,IMP,14
+60,7,December 2021,New South Wales,IMP,7
+61,11,January 2022,New South Wales,IMP,11
+62,14,February 2022,New South Wales,IMP,14
+63,19,March 2022,New South Wales,IMP,19
+64,12,April 2022,New South Wales,IMP,12
+65,23,May 2022,New South Wales,IMP,23
+66,14,June 2022,New South Wales,IMP,14
+67,18,July 2022,New South Wales,IMP,18
+68,11,August 2022,New South Wales,IMP,11
+69,20,September 2022,New South Wales,IMP,20
+70,23,October 2022,New South Wales,IMP,23
+71,12,November 2022,New South Wales,IMP,12
+72,11,December 2022,New South Wales,IMP,11
+73,24,January 2023,New South Wales,IMP,24
+74,24,February 2023,New South Wales,IMP,24
+75,19,March 2023,New South Wales,IMP,19
+76,20,April 2023,New South Wales,IMP,20
+77,29,May 2023,New South Wales,IMP,29
+78,24,June 2023,New South Wales,IMP,24
+79,31,July 2023,New South Wales,IMP,31
+80,22,August 2023,New South Wales,IMP,22
+81,15,September 2023,New South Wales,IMP,15
+82,17,October 2023,New South Wales,IMP,17
+83,34,November 2023,New South Wales,IMP,34
+84,24,December 2023,New South Wales,IMP,24
+85,26,January 2024,New South Wales,IMP,26
+86,45,February 2024,New South Wales,IMP,45
+87,23,March 2024,New South Wales,IMP,23
+88,34,April 2024,New South Wales,IMP,34
+89,34,May 2024,New South Wales,IMP,34
+90,24,June 2024,New South Wales,IMP,24
+91,13,July 2024,New South Wales,IMP,13
+92,14,August 2024,New South Wales,IMP,14
+93,16,September 2024,New South Wales,IMP,16
+94,16,October 2024,New South Wales,IMP,16
+95,25,November 2024,New South Wales,IMP,25
+96,37,December 2024,New South Wales,IMP,37
+97,28,January 2025,New South Wales,IMP,28
+98,30,February 2025,New South Wales,IMP,30
+99,30,March 2025,New South Wales,IMP,30
+100,36,April 2025,New South Wales,IMP,36
+101,20,May 2025,New South Wales,IMP,20
+102,41,June 2025,New South Wales,IMP,41
+103,26,July 2025,New South Wales,IMP,26
+104,25,August 2025,New South Wales,IMP,25
+105,23,September 2025,New South Wales,IMP,23
+12,1,December 2017,New South Wales,"IMP, KPC",1
+96,1,December 2024,New South Wales,"IMP, KPC",1
+48,2,December 2020,New South Wales,"IMP, NDM",2
+51,1,March 2021,New South Wales,"IMP, NDM",1
+54,1,June 2021,New South Wales,"IMP, NDM",1
+64,3,April 2022,New South Wales,"IMP, NDM",3
+65,1,May 2022,New South Wales,"IMP, NDM",1
+74,1,February 2023,New South Wales,"IMP, NDM",1
+76,1,April 2023,New South Wales,"IMP, NDM",1
+77,2,May 2023,New South Wales,"IMP, NDM",2
+83,1,November 2023,New South Wales,"IMP, NDM",1
+86,2,February 2024,New South Wales,"IMP, NDM",2
+90,2,June 2024,New South Wales,"IMP, NDM",2
+92,1,August 2024,New South Wales,"IMP, NDM",1
+95,1,November 2024,New South Wales,"IMP, NDM",1
+96,1,December 2024,New South Wales,"IMP, NDM",1
+98,3,February 2025,New South Wales,"IMP, NDM",3
+99,1,March 2025,New South Wales,"IMP, NDM",1
+101,1,May 2025,New South Wales,"IMP, NDM",1
+102,1,June 2025,New South Wales,"IMP, NDM",1
+104,1,August 2025,New South Wales,"IMP, NDM",1
+105,1,September 2025,New South Wales,"IMP, NDM",1
+11,1,November 2017,New South Wales,"IMP, OXA-48-like",1
+48,1,December 2020,New South Wales,"IMP, OXA-48-like",1
+49,4,January 2021,New South Wales,"IMP, OXA-48-like",4
+52,1,April 2021,New South Wales,"IMP, OXA-48-like",1
+53,1,May 2021,New South Wales,"IMP, OXA-48-like",1
+58,1,October 2021,New South Wales,"IMP, OXA-48-like",1
+80,1,August 2023,New South Wales,"IMP, OXA-48-like",1
+98,1,February 2025,New South Wales,"IMP, OXA-48-like",1
+99,1,March 2025,New South Wales,"IMP, OXA-48-like",1
+40,1,April 2020,New South Wales,"IMP, OXA-48-like, armA",1
+5,1,May 2017,New South Wales,KPC,1
+8,1,August 2017,New South Wales,KPC,1
+11,1,November 2017,New South Wales,KPC,1
+19,1,July 2018,New South Wales,KPC,1
+20,1,August 2018,New South Wales,KPC,1
+21,1,September 2018,New South Wales,KPC,1
+22,2,October 2018,New South Wales,KPC,2
+24,1,December 2018,New South Wales,KPC,1
+31,1,July 2019,New South Wales,KPC,1
+32,1,August 2019,New South Wales,KPC,1
+47,1,November 2020,New South Wales,KPC,1
+50,1,February 2021,New South Wales,KPC,1
+79,1,July 2023,New South Wales,KPC,1
+80,2,August 2023,New South Wales,KPC,2
+81,1,September 2023,New South Wales,KPC,1
+82,1,October 2023,New South Wales,KPC,1
+84,1,December 2023,New South Wales,KPC,1
+86,1,February 2024,New South Wales,KPC,1
+88,2,April 2024,New South Wales,KPC,2
+90,1,June 2024,New South Wales,KPC,1
+92,1,August 2024,New South Wales,KPC,1
+95,1,November 2024,New South Wales,KPC,1
+97,3,January 2025,New South Wales,KPC,3
+98,2,February 2025,New South Wales,KPC,2
+103,2,July 2025,New South Wales,KPC,2
+92,3,August 2024,New South Wales,"KPC, NDM",3
+73,1,January 2023,New South Wales,"KPC, NDM, OXA-48-like",1
+80,1,August 2023,New South Wales,"KPC, NDM, OXA-48-like",1
+81,1,September 2023,New South Wales,"KPC, NDM, OXA-48-like",1
+94,1,October 2024,New South Wales,"KPC, NDM, OXA-48-like",1
+76,1,April 2023,New South Wales,"KPC, NDM, OXA-48-like, rmtB",1
+12,1,December 2017,New South Wales,"KPC, NDM, rmtB",1
+95,1,November 2024,New South Wales,"KPC, rmtB",1
+96,1,December 2024,New South Wales,"KPC, rmtB",1
+25,1,January 2019,New South Wales,MCR,1
+30,1,June 2019,New South Wales,MCR,1
+1,3,January 2017,New South Wales,NDM,3
+4,2,April 2017,New South Wales,NDM,2
+6,1,June 2017,New South Wales,NDM,1
+7,4,July 2017,New South Wales,NDM,4
+9,3,September 2017,New South Wales,NDM,3
+10,2,October 2017,New South Wales,NDM,2
+11,1,November 2017,New South Wales,NDM,1
+12,2,December 2017,New South Wales,NDM,2
+14,4,February 2018,New South Wales,NDM,4
+15,1,March 2018,New South Wales,NDM,1
+16,3,April 2018,New South Wales,NDM,3
+17,6,May 2018,New South Wales,NDM,6
+18,1,June 2018,New South Wales,NDM,1
+20,3,August 2018,New South Wales,NDM,3
+21,1,September 2018,New South Wales,NDM,1
+22,4,October 2018,New South Wales,NDM,4
+23,1,November 2018,New South Wales,NDM,1
+24,4,December 2018,New South Wales,NDM,4
+25,8,January 2019,New South Wales,NDM,8
+26,1,February 2019,New South Wales,NDM,1
+27,3,March 2019,New South Wales,NDM,3
+28,1,April 2019,New South Wales,NDM,1
+29,9,May 2019,New South Wales,NDM,9
+30,4,June 2019,New South Wales,NDM,4
+31,2,July 2019,New South Wales,NDM,2
+32,8,August 2019,New South Wales,NDM,8
+33,6,September 2019,New South Wales,NDM,6
+34,7,October 2019,New South Wales,NDM,7
+35,5,November 2019,New South Wales,NDM,5
+36,4,December 2019,New South Wales,NDM,4
+37,3,January 2020,New South Wales,NDM,3
+38,7,February 2020,New South Wales,NDM,7
+39,7,March 2020,New South Wales,NDM,7
+42,3,June 2020,New South Wales,NDM,3
+43,3,July 2020,New South Wales,NDM,3
+44,3,August 2020,New South Wales,NDM,3
+46,2,October 2020,New South Wales,NDM,2
+47,2,November 2020,New South Wales,NDM,2
+48,6,December 2020,New South Wales,NDM,6
+49,4,January 2021,New South Wales,NDM,4
+51,9,March 2021,New South Wales,NDM,9
+52,5,April 2021,New South Wales,NDM,5
+53,4,May 2021,New South Wales,NDM,4
+54,7,June 2021,New South Wales,NDM,7
+55,4,July 2021,New South Wales,NDM,4
+56,6,August 2021,New South Wales,NDM,6
+57,1,September 2021,New South Wales,NDM,1
+58,1,October 2021,New South Wales,NDM,1
+59,2,November 2021,New South Wales,NDM,2
+61,2,January 2022,New South Wales,NDM,2
+62,4,February 2022,New South Wales,NDM,4
+63,4,March 2022,New South Wales,NDM,4
+64,5,April 2022,New South Wales,NDM,5
+65,5,May 2022,New South Wales,NDM,5
+66,7,June 2022,New South Wales,NDM,7
+67,5,July 2022,New South Wales,NDM,5
+68,3,August 2022,New South Wales,NDM,3
+69,6,September 2022,New South Wales,NDM,6
+70,5,October 2022,New South Wales,NDM,5
+71,5,November 2022,New South Wales,NDM,5
+72,7,December 2022,New South Wales,NDM,7
+73,5,January 2023,New South Wales,NDM,5
+74,4,February 2023,New South Wales,NDM,4
+75,7,March 2023,New South Wales,NDM,7
+76,6,April 2023,New South Wales,NDM,6
+77,15,May 2023,New South Wales,NDM,15
+78,13,June 2023,New South Wales,NDM,13
+79,12,July 2023,New South Wales,NDM,12
+80,4,August 2023,New South Wales,NDM,4
+81,12,September 2023,New South Wales,NDM,12
+82,8,October 2023,New South Wales,NDM,8
+83,22,November 2023,New South Wales,NDM,22
+84,18,December 2023,New South Wales,NDM,18
+85,14,January 2024,New South Wales,NDM,14
+86,22,February 2024,New South Wales,NDM,22
+87,16,March 2024,New South Wales,NDM,16
+88,13,April 2024,New South Wales,NDM,13
+89,14,May 2024,New South Wales,NDM,14
+90,16,June 2024,New South Wales,NDM,16
+91,18,July 2024,New South Wales,NDM,18
+92,9,August 2024,New South Wales,NDM,9
+93,14,September 2024,New South Wales,NDM,14
+94,16,October 2024,New South Wales,NDM,16
+95,11,November 2024,New South Wales,NDM,11
+96,12,December 2024,New South Wales,NDM,12
+97,17,January 2025,New South Wales,NDM,17
+98,16,February 2025,New South Wales,NDM,16
+99,20,March 2025,New South Wales,NDM,20
+100,24,April 2025,New South Wales,NDM,24
+101,17,May 2025,New South Wales,NDM,17
+102,15,June 2025,New South Wales,NDM,15
+103,18,July 2025,New South Wales,NDM,18
+104,17,August 2025,New South Wales,NDM,17
+105,12,September 2025,New South Wales,NDM,12
+93,1,September 2024,New South Wales,"NDM, MCR",1
+102,1,June 2025,New South Wales,"NDM, MCR",1
+3,2,March 2017,New South Wales,"NDM, OXA-48-like",2
+4,2,April 2017,New South Wales,"NDM, OXA-48-like",2
+5,3,May 2017,New South Wales,"NDM, OXA-48-like",3
+10,1,October 2017,New South Wales,"NDM, OXA-48-like",1
+12,1,December 2017,New South Wales,"NDM, OXA-48-like",1
+18,1,June 2018,New South Wales,"NDM, OXA-48-like",1
+25,2,January 2019,New South Wales,"NDM, OXA-48-like",2
+27,2,March 2019,New South Wales,"NDM, OXA-48-like",2
+28,1,April 2019,New South Wales,"NDM, OXA-48-like",1
+32,1,August 2019,New South Wales,"NDM, OXA-48-like",1
+39,1,March 2020,New South Wales,"NDM, OXA-48-like",1
+51,1,March 2021,New South Wales,"NDM, OXA-48-like",1
+61,1,January 2022,New South Wales,"NDM, OXA-48-like",1
+63,1,March 2022,New South Wales,"NDM, OXA-48-like",1
+64,2,April 2022,New South Wales,"NDM, OXA-48-like",2
+67,1,July 2022,New South Wales,"NDM, OXA-48-like",1
+68,1,August 2022,New South Wales,"NDM, OXA-48-like",1
+70,2,October 2022,New South Wales,"NDM, OXA-48-like",2
+71,1,November 2022,New South Wales,"NDM, OXA-48-like",1
+72,1,December 2022,New South Wales,"NDM, OXA-48-like",1
+73,1,January 2023,New South Wales,"NDM, OXA-48-like",1
+74,1,February 2023,New South Wales,"NDM, OXA-48-like",1
+75,5,March 2023,New South Wales,"NDM, OXA-48-like",5
+76,1,April 2023,New South Wales,"NDM, OXA-48-like",1
+77,1,May 2023,New South Wales,"NDM, OXA-48-like",1
+79,6,July 2023,New South Wales,"NDM, OXA-48-like",6
+80,2,August 2023,New South Wales,"NDM, OXA-48-like",2
+83,5,November 2023,New South Wales,"NDM, OXA-48-like",5
+84,1,December 2023,New South Wales,"NDM, OXA-48-like",1
+85,1,January 2024,New South Wales,"NDM, OXA-48-like",1
+86,1,February 2024,New South Wales,"NDM, OXA-48-like",1
+87,2,March 2024,New South Wales,"NDM, OXA-48-like",2
+89,1,May 2024,New South Wales,"NDM, OXA-48-like",1
+91,1,July 2024,New South Wales,"NDM, OXA-48-like",1
+92,1,August 2024,New South Wales,"NDM, OXA-48-like",1
+94,2,October 2024,New South Wales,"NDM, OXA-48-like",2
+96,1,December 2024,New South Wales,"NDM, OXA-48-like",1
+97,3,January 2025,New South Wales,"NDM, OXA-48-like",3
+98,4,February 2025,New South Wales,"NDM, OXA-48-like",4
+99,2,March 2025,New South Wales,"NDM, OXA-48-like",2
+101,3,May 2025,New South Wales,"NDM, OXA-48-like",3
+102,1,June 2025,New South Wales,"NDM, OXA-48-like",1
+103,1,July 2025,New South Wales,"NDM, OXA-48-like",1
+104,2,August 2025,New South Wales,"NDM, OXA-48-like",2
+105,1,September 2025,New South Wales,"NDM, OXA-48-like",1
+9,1,September 2017,New South Wales,"NDM, OXA-48-like, armA",1
+11,1,November 2017,New South Wales,"NDM, OXA-48-like, armA",1
+27,1,March 2019,New South Wales,"NDM, OXA-48-like, armA",1
+67,1,July 2022,New South Wales,"NDM, OXA-48-like, armA",1
+73,1,January 2023,New South Wales,"NDM, OXA-48-like, armA",1
+9,1,September 2017,New South Wales,"NDM, OXA-48-like, rmtB",1
+17,1,May 2018,New South Wales,"NDM, OXA-48-like, rmtB",1
+35,1,November 2019,New South Wales,"NDM, OXA-48-like, rmtB",1
+36,4,December 2019,New South Wales,"NDM, OXA-48-like, rmtB",4
+67,1,July 2022,New South Wales,"NDM, OXA-48-like, rmtB",1
+73,1,January 2023,New South Wales,"NDM, OXA-48-like, rmtB",1
+74,1,February 2023,New South Wales,"NDM, OXA-48-like, rmtB",1
+78,1,June 2023,New South Wales,"NDM, OXA-48-like, rmtB",1
+86,1,February 2024,New South Wales,"NDM, OXA-48-like, rmtB",1
+97,1,January 2025,New South Wales,"NDM, OXA-48-like, rmtB",1
+101,1,May 2025,New South Wales,"NDM, OXA-48-like, rmtB",1
+12,1,December 2017,New South Wales,"NDM, OXA-48-like, rmtC",1
+69,1,September 2022,New South Wales,"NDM, OXA-48-like, rmtC",1
+18,2,June 2018,New South Wales,"NDM, armA",2
+32,2,August 2019,New South Wales,"NDM, armA",2
+43,2,July 2020,New South Wales,"NDM, armA",2
+45,1,September 2020,New South Wales,"NDM, armA",1
+11,1,November 2017,New South Wales,"NDM, rmtB",1
+14,1,February 2018,New South Wales,"NDM, rmtB",1
+17,2,May 2018,New South Wales,"NDM, rmtB",2
+29,1,May 2019,New South Wales,"NDM, rmtB",1
+35,1,November 2019,New South Wales,"NDM, rmtB",1
+39,4,March 2020,New South Wales,"NDM, rmtB",4
+40,1,April 2020,New South Wales,"NDM, rmtB",1
+41,2,May 2020,New South Wales,"NDM, rmtB",2
+61,1,January 2022,New South Wales,"NDM, rmtB",1
+69,1,September 2022,New South Wales,"NDM, rmtB",1
+71,1,November 2022,New South Wales,"NDM, rmtB",1
+74,2,February 2023,New South Wales,"NDM, rmtB",2
+77,3,May 2023,New South Wales,"NDM, rmtB",3
+78,1,June 2023,New South Wales,"NDM, rmtB",1
+79,1,July 2023,New South Wales,"NDM, rmtB",1
+100,1,April 2025,New South Wales,"NDM, rmtB",1
+11,1,November 2017,New South Wales,"NDM, rmtC",1
+12,1,December 2017,New South Wales,"NDM, rmtC",1
+25,1,January 2019,New South Wales,"NDM, rmtC",1
+38,1,February 2020,New South Wales,"NDM, rmtC",1
+41,1,May 2020,New South Wales,"NDM, rmtC",1
+97,1,January 2025,New South Wales,"NDM, rmtC",1
+6,1,June 2017,New South Wales,"NDM, rmtF",1
+34,1,October 2019,New South Wales,OXA-23-like,1
+42,1,June 2020,New South Wales,OXA-23-like,1
+44,1,August 2020,New South Wales,OXA-23-like,1
+45,1,September 2020,New South Wales,OXA-23-like,1
+54,1,June 2021,New South Wales,OXA-23-like,1
+66,1,June 2022,New South Wales,OXA-23-like,1
+75,1,March 2023,New South Wales,OXA-23-like,1
+76,1,April 2023,New South Wales,OXA-23-like,1
+78,2,June 2023,New South Wales,OXA-23-like,2
+79,1,July 2023,New South Wales,OXA-23-like,1
+88,2,April 2024,New South Wales,OXA-23-like,2
+89,1,May 2024,New South Wales,OXA-23-like,1
+90,1,June 2024,New South Wales,OXA-23-like,1
+91,2,July 2024,New South Wales,OXA-23-like,2
+94,1,October 2024,New South Wales,OXA-23-like,1
+97,1,January 2025,New South Wales,OXA-23-like,1
+98,1,February 2025,New South Wales,OXA-23-like,1
+104,1,August 2025,New South Wales,OXA-23-like,1
+3,1,March 2017,New South Wales,OXA-48-like,1
+6,1,June 2017,New South Wales,OXA-48-like,1
+7,1,July 2017,New South Wales,OXA-48-like,1
+8,1,August 2017,New South Wales,OXA-48-like,1
+9,1,September 2017,New South Wales,OXA-48-like,1
+10,1,October 2017,New South Wales,OXA-48-like,1
+12,2,December 2017,New South Wales,OXA-48-like,2
+13,2,January 2018,New South Wales,OXA-48-like,2
+14,1,February 2018,New South Wales,OXA-48-like,1
+15,1,March 2018,New South Wales,OXA-48-like,1
+17,1,May 2018,New South Wales,OXA-48-like,1
+18,2,June 2018,New South Wales,OXA-48-like,2
+20,1,August 2018,New South Wales,OXA-48-like,1
+21,2,September 2018,New South Wales,OXA-48-like,2
+22,1,October 2018,New South Wales,OXA-48-like,1
+23,2,November 2018,New South Wales,OXA-48-like,2
+24,4,December 2018,New South Wales,OXA-48-like,4
+25,3,January 2019,New South Wales,OXA-48-like,3
+27,3,March 2019,New South Wales,OXA-48-like,3
+28,1,April 2019,New South Wales,OXA-48-like,1
+29,1,May 2019,New South Wales,OXA-48-like,1
+30,1,June 2019,New South Wales,OXA-48-like,1
+31,1,July 2019,New South Wales,OXA-48-like,1
+32,1,August 2019,New South Wales,OXA-48-like,1
+33,1,September 2019,New South Wales,OXA-48-like,1
+35,2,November 2019,New South Wales,OXA-48-like,2
+36,3,December 2019,New South Wales,OXA-48-like,3
+37,3,January 2020,New South Wales,OXA-48-like,3
+38,1,February 2020,New South Wales,OXA-48-like,1
+41,1,May 2020,New South Wales,OXA-48-like,1
+42,2,June 2020,New South Wales,OXA-48-like,2
+43,2,July 2020,New South Wales,OXA-48-like,2
+44,1,August 2020,New South Wales,OXA-48-like,1
+45,2,September 2020,New South Wales,OXA-48-like,2
+46,2,October 2020,New South Wales,OXA-48-like,2
+47,1,November 2020,New South Wales,OXA-48-like,1
+48,2,December 2020,New South Wales,OXA-48-like,2
+50,1,February 2021,New South Wales,OXA-48-like,1
+51,1,March 2021,New South Wales,OXA-48-like,1
+53,2,May 2021,New South Wales,OXA-48-like,2
+56,1,August 2021,New South Wales,OXA-48-like,1
+57,2,September 2021,New South Wales,OXA-48-like,2
+58,3,October 2021,New South Wales,OXA-48-like,3
+59,1,November 2021,New South Wales,OXA-48-like,1
+60,1,December 2021,New South Wales,OXA-48-like,1
+62,2,February 2022,New South Wales,OXA-48-like,2
+63,1,March 2022,New South Wales,OXA-48-like,1
+64,3,April 2022,New South Wales,OXA-48-like,3
+65,2,May 2022,New South Wales,OXA-48-like,2
+67,4,July 2022,New South Wales,OXA-48-like,4
+68,3,August 2022,New South Wales,OXA-48-like,3
+69,1,September 2022,New South Wales,OXA-48-like,1
+70,2,October 2022,New South Wales,OXA-48-like,2
+71,4,November 2022,New South Wales,OXA-48-like,4
+72,1,December 2022,New South Wales,OXA-48-like,1
+73,3,January 2023,New South Wales,OXA-48-like,3
+74,4,February 2023,New South Wales,OXA-48-like,4
+75,3,March 2023,New South Wales,OXA-48-like,3
+76,5,April 2023,New South Wales,OXA-48-like,5
+77,5,May 2023,New South Wales,OXA-48-like,5
+78,8,June 2023,New South Wales,OXA-48-like,8
+79,3,July 2023,New South Wales,OXA-48-like,3
+80,7,August 2023,New South Wales,OXA-48-like,7
+81,6,September 2023,New South Wales,OXA-48-like,6
+82,4,October 2023,New South Wales,OXA-48-like,4
+83,5,November 2023,New South Wales,OXA-48-like,5
+84,3,December 2023,New South Wales,OXA-48-like,3
+85,7,January 2024,New South Wales,OXA-48-like,7
+86,2,February 2024,New South Wales,OXA-48-like,2
+87,5,March 2024,New South Wales,OXA-48-like,5
+88,3,April 2024,New South Wales,OXA-48-like,3
+89,6,May 2024,New South Wales,OXA-48-like,6
+90,9,June 2024,New South Wales,OXA-48-like,9
+91,4,July 2024,New South Wales,OXA-48-like,4
+92,4,August 2024,New South Wales,OXA-48-like,4
+93,6,September 2024,New South Wales,OXA-48-like,6
+94,8,October 2024,New South Wales,OXA-48-like,8
+95,5,November 2024,New South Wales,OXA-48-like,5
+96,9,December 2024,New South Wales,OXA-48-like,9
+97,3,January 2025,New South Wales,OXA-48-like,3
+98,2,February 2025,New South Wales,OXA-48-like,2
+99,9,March 2025,New South Wales,OXA-48-like,9
+100,7,April 2025,New South Wales,OXA-48-like,7
+101,6,May 2025,New South Wales,OXA-48-like,6
+102,6,June 2025,New South Wales,OXA-48-like,6
+103,3,July 2025,New South Wales,OXA-48-like,3
+104,12,August 2025,New South Wales,OXA-48-like,12
+105,3,September 2025,New South Wales,OXA-48-like,3
+10,1,October 2017,New South Wales,"OXA-48-like, armA",1
+28,1,April 2019,New South Wales,"OXA-48-like, armA",1
+48,1,December 2020,New South Wales,"OXA-48-like, armA",1
+59,2,November 2021,New South Wales,"OXA-48-like, armA",2
+64,1,April 2022,New South Wales,"OXA-48-like, armA",1
+67,1,July 2022,New South Wales,"OXA-48-like, armA",1
+68,1,August 2022,New South Wales,"OXA-48-like, armA",1
+80,1,August 2023,New South Wales,"OXA-48-like, armA",1
+19,1,July 2018,New South Wales,"OXA-48-like, rmtB",1
+39,1,March 2020,New South Wales,"OXA-48-like, rmtF",1
+101,1,May 2025,New South Wales,"OXA-48-like, rmtF",1
+40,1,April 2020,New South Wales,SME,1
+60,1,December 2021,New South Wales,SME,1
+67,1,July 2022,New South Wales,SME,1
+80,1,August 2023,New South Wales,SME,1
+91,1,July 2024,New South Wales,SME,1
+6,1,June 2017,New South Wales,VIM,1
+32,1,August 2019,New South Wales,VIM,1
+46,1,October 2020,New South Wales,VIM,1
+93,1,September 2024,New South Wales,VIM,1
+100,1,April 2025,New South Wales,VIM,1
+104,1,August 2025,New South Wales,VIM,1
+7,1,July 2017,New South Wales,armA,1
+34,1,October 2019,New South Wales,armA,1
+39,1,March 2020,New South Wales,armA,1
+67,1,July 2022,New South Wales,armA,1
+69,1,September 2022,New South Wales,armA,1
+79,1,July 2023,New South Wales,armA,1
+83,1,November 2023,New South Wales,armA,1
+93,1,September 2024,New South Wales,armA,1
+96,1,December 2024,New South Wales,armA,1
+26,1,February 2019,New South Wales,rmtB,1
+87,1,March 2024,New South Wales,rmtB,1
+7,1,July 2017,New South Wales,rmtF,1
+11,1,November 2017,New South Wales,rmtF,1
+12,1,December 2017,New South Wales,rmtF,1
+63,1,March 2022,New South Wales,rmtF,1
+67,1,July 2022,New South Wales,rmtF,1
+22,1,October 2018,Northern Territory,IMP,1
+32,2,August 2019,Northern Territory,IMP,2
+54,1,June 2021,Northern Territory,IMP,1
+66,1,June 2022,Northern Territory,IMP,1
+72,1,December 2022,Northern Territory,IMP,1
+74,1,February 2023,Northern Territory,IMP,1
+74,1,February 2023,Northern Territory,"IMP, NDM",1
+15,2,March 2018,Northern Territory,NDM,2
+16,1,April 2018,Northern Territory,NDM,1
+17,1,May 2018,Northern Territory,NDM,1
+23,1,November 2018,Northern Territory,NDM,1
+27,1,March 2019,Northern Territory,NDM,1
+31,1,July 2019,Northern Territory,NDM,1
+33,1,September 2019,Northern Territory,NDM,1
+35,1,November 2019,Northern Territory,NDM,1
+36,1,December 2019,Northern Territory,NDM,1
+38,2,February 2020,Northern Territory,NDM,2
+47,1,November 2020,Northern Territory,NDM,1
+55,1,July 2021,Northern Territory,NDM,1
+57,1,September 2021,Northern Territory,NDM,1
+78,1,June 2023,Northern Territory,NDM,1
+79,1,July 2023,Northern Territory,NDM,1
+82,1,October 2023,Northern Territory,NDM,1
+84,2,December 2023,Northern Territory,NDM,2
+85,1,January 2024,Northern Territory,NDM,1
+87,2,March 2024,Northern Territory,NDM,2
+89,1,May 2024,Northern Territory,NDM,1
+92,1,August 2024,Northern Territory,NDM,1
+94,1,October 2024,Northern Territory,NDM,1
+96,2,December 2024,Northern Territory,NDM,2
+101,1,May 2025,Northern Territory,NDM,1
+102,3,June 2025,Northern Territory,NDM,3
+103,1,July 2025,Northern Territory,NDM,1
+105,1,September 2025,Northern Territory,NDM,1
+85,1,January 2024,Northern Territory,OXA-48-like,1
+87,1,March 2024,Northern Territory,OXA-48-like,1
+101,1,May 2025,Queensland,"GES, IMP",1
+25,1,January 2019,Queensland,IMI,1
+30,1,June 2019,Queensland,IMI,1
+65,1,May 2022,Queensland,IMI,1
+67,1,July 2022,Queensland,IMI,1
+83,1,November 2023,Queensland,IMI,1
+86,2,February 2024,Queensland,IMI,2
+88,1,April 2024,Queensland,IMI,1
+97,1,January 2025,Queensland,IMI,1
+98,1,February 2025,Queensland,IMI,1
+99,1,March 2025,Queensland,IMI,1
+100,2,April 2025,Queensland,IMI,2
+101,1,May 2025,Queensland,IMI,1
+1,8,January 2017,Queensland,IMP,8
+2,10,February 2017,Queensland,IMP,10
+3,9,March 2017,Queensland,IMP,9
+4,5,April 2017,Queensland,IMP,5
+5,12,May 2017,Queensland,IMP,12
+6,8,June 2017,Queensland,IMP,8
+7,7,July 2017,Queensland,IMP,7
+8,6,August 2017,Queensland,IMP,6
+9,7,September 2017,Queensland,IMP,7
+10,11,October 2017,Queensland,IMP,11
+11,10,November 2017,Queensland,IMP,10
+12,7,December 2017,Queensland,IMP,7
+13,16,January 2018,Queensland,IMP,16
+14,10,February 2018,Queensland,IMP,10
+15,7,March 2018,Queensland,IMP,7
+16,14,April 2018,Queensland,IMP,14
+17,11,May 2018,Queensland,IMP,11
+18,12,June 2018,Queensland,IMP,12
+19,11,July 2018,Queensland,IMP,11
+20,6,August 2018,Queensland,IMP,6
+21,14,September 2018,Queensland,IMP,14
+22,15,October 2018,Queensland,IMP,15
+23,8,November 2018,Queensland,IMP,8
+24,13,December 2018,Queensland,IMP,13
+25,13,January 2019,Queensland,IMP,13
+26,6,February 2019,Queensland,IMP,6
+27,15,March 2019,Queensland,IMP,15
+28,10,April 2019,Queensland,IMP,10
+29,9,May 2019,Queensland,IMP,9
+30,8,June 2019,Queensland,IMP,8
+31,10,July 2019,Queensland,IMP,10
+32,12,August 2019,Queensland,IMP,12
+33,7,September 2019,Queensland,IMP,7
+34,11,October 2019,Queensland,IMP,11
+35,24,November 2019,Queensland,IMP,24
+36,17,December 2019,Queensland,IMP,17
+37,6,January 2020,Queensland,IMP,6
+38,8,February 2020,Queensland,IMP,8
+39,8,March 2020,Queensland,IMP,8
+40,6,April 2020,Queensland,IMP,6
+41,4,May 2020,Queensland,IMP,4
+42,2,June 2020,Queensland,IMP,2
+43,21,July 2020,Queensland,IMP,21
+44,12,August 2020,Queensland,IMP,12
+45,10,September 2020,Queensland,IMP,10
+46,12,October 2020,Queensland,IMP,12
+47,8,November 2020,Queensland,IMP,8
+48,9,December 2020,Queensland,IMP,9
+49,14,January 2021,Queensland,IMP,14
+50,13,February 2021,Queensland,IMP,13
+51,5,March 2021,Queensland,IMP,5
+52,9,April 2021,Queensland,IMP,9
+53,11,May 2021,Queensland,IMP,11
+54,5,June 2021,Queensland,IMP,5
+55,9,July 2021,Queensland,IMP,9
+56,15,August 2021,Queensland,IMP,15
+57,9,September 2021,Queensland,IMP,9
+58,7,October 2021,Queensland,IMP,7
+59,10,November 2021,Queensland,IMP,10
+60,16,December 2021,Queensland,IMP,16
+61,11,January 2022,Queensland,IMP,11
+62,16,February 2022,Queensland,IMP,16
+63,14,March 2022,Queensland,IMP,14
+64,23,April 2022,Queensland,IMP,23
+65,21,May 2022,Queensland,IMP,21
+66,12,June 2022,Queensland,IMP,12
+67,11,July 2022,Queensland,IMP,11
+68,10,August 2022,Queensland,IMP,10
+69,10,September 2022,Queensland,IMP,10
+70,14,October 2022,Queensland,IMP,14
+71,13,November 2022,Queensland,IMP,13
+72,12,December 2022,Queensland,IMP,12
+73,18,January 2023,Queensland,IMP,18
+74,13,February 2023,Queensland,IMP,13
+75,24,March 2023,Queensland,IMP,24
+76,9,April 2023,Queensland,IMP,9
+77,3,May 2023,Queensland,IMP,3
+78,7,June 2023,Queensland,IMP,7
+79,6,July 2023,Queensland,IMP,6
+80,8,August 2023,Queensland,IMP,8
+81,7,September 2023,Queensland,IMP,7
+82,8,October 2023,Queensland,IMP,8
+83,8,November 2023,Queensland,IMP,8
+84,4,December 2023,Queensland,IMP,4
+85,15,January 2024,Queensland,IMP,15
+86,17,February 2024,Queensland,IMP,17
+87,19,March 2024,Queensland,IMP,19
+88,11,April 2024,Queensland,IMP,11
+89,11,May 2024,Queensland,IMP,11
+90,21,June 2024,Queensland,IMP,21
+91,15,July 2024,Queensland,IMP,15
+92,16,August 2024,Queensland,IMP,16
+93,14,September 2024,Queensland,IMP,14
+94,21,October 2024,Queensland,IMP,21
+95,9,November 2024,Queensland,IMP,9
+96,18,December 2024,Queensland,IMP,18
+97,16,January 2025,Queensland,IMP,16
+98,14,February 2025,Queensland,IMP,14
+99,17,March 2025,Queensland,IMP,17
+100,12,April 2025,Queensland,IMP,12
+101,20,May 2025,Queensland,IMP,20
+102,13,June 2025,Queensland,IMP,13
+103,18,July 2025,Queensland,IMP,18
+104,16,August 2025,Queensland,IMP,16
+105,7,September 2025,Queensland,IMP,7
+53,1,May 2021,Queensland,"IMP, NDM",1
+87,1,March 2024,Queensland,"IMP, NDM",1
+90,1,June 2024,Queensland,"IMP, NDM",1
+94,1,October 2024,Queensland,"IMP, NDM",1
+104,1,August 2025,Queensland,"IMP, NDM",1
+8,1,August 2017,Queensland,"IMP, OXA-48-like",1
+38,1,February 2020,Queensland,"IMP, OXA-48-like",1
+3,1,March 2017,Queensland,KPC,1
+6,1,June 2017,Queensland,KPC,1
+19,1,July 2018,Queensland,KPC,1
+25,1,January 2019,Queensland,KPC,1
+30,1,June 2019,Queensland,KPC,1
+31,1,July 2019,Queensland,KPC,1
+59,1,November 2021,Queensland,KPC,1
+63,1,March 2022,Queensland,KPC,1
+74,1,February 2023,Queensland,KPC,1
+75,3,March 2023,Queensland,KPC,3
+84,1,December 2023,Queensland,KPC,1
+91,1,July 2024,Queensland,KPC,1
+92,1,August 2024,Queensland,KPC,1
+95,1,November 2024,Queensland,KPC,1
+97,1,January 2025,Queensland,KPC,1
+98,1,February 2025,Queensland,KPC,1
+101,2,May 2025,Queensland,KPC,2
+102,1,June 2025,Queensland,KPC,1
+19,1,July 2018,Queensland,"KPC, OXA-48-like",1
+4,2,April 2017,Queensland,NDM,2
+6,1,June 2017,Queensland,NDM,1
+7,3,July 2017,Queensland,NDM,3
+8,1,August 2017,Queensland,NDM,1
+10,1,October 2017,Queensland,NDM,1
+11,1,November 2017,Queensland,NDM,1
+12,2,December 2017,Queensland,NDM,2
+13,2,January 2018,Queensland,NDM,2
+14,1,February 2018,Queensland,NDM,1
+15,2,March 2018,Queensland,NDM,2
+16,2,April 2018,Queensland,NDM,2
+17,1,May 2018,Queensland,NDM,1
+18,2,June 2018,Queensland,NDM,2
+20,3,August 2018,Queensland,NDM,3
+21,1,September 2018,Queensland,NDM,1
+22,2,October 2018,Queensland,NDM,2
+23,4,November 2018,Queensland,NDM,4
+24,9,December 2018,Queensland,NDM,9
+25,2,January 2019,Queensland,NDM,2
+26,4,February 2019,Queensland,NDM,4
+28,3,April 2019,Queensland,NDM,3
+29,1,May 2019,Queensland,NDM,1
+30,3,June 2019,Queensland,NDM,3
+31,1,July 2019,Queensland,NDM,1
+32,2,August 2019,Queensland,NDM,2
+33,3,September 2019,Queensland,NDM,3
+34,1,October 2019,Queensland,NDM,1
+37,1,January 2020,Queensland,NDM,1
+38,3,February 2020,Queensland,NDM,3
+39,1,March 2020,Queensland,NDM,1
+40,2,April 2020,Queensland,NDM,2
+42,1,June 2020,Queensland,NDM,1
+43,1,July 2020,Queensland,NDM,1
+45,2,September 2020,Queensland,NDM,2
+47,2,November 2020,Queensland,NDM,2
+48,1,December 2020,Queensland,NDM,1
+49,3,January 2021,Queensland,NDM,3
+50,2,February 2021,Queensland,NDM,2
+51,3,March 2021,Queensland,NDM,3
+53,1,May 2021,Queensland,NDM,1
+54,5,June 2021,Queensland,NDM,5
+55,1,July 2021,Queensland,NDM,1
+56,2,August 2021,Queensland,NDM,2
+57,2,September 2021,Queensland,NDM,2
+58,2,October 2021,Queensland,NDM,2
+60,3,December 2021,Queensland,NDM,3
+61,1,January 2022,Queensland,NDM,1
+63,1,March 2022,Queensland,NDM,1
+64,5,April 2022,Queensland,NDM,5
+65,6,May 2022,Queensland,NDM,6
+66,4,June 2022,Queensland,NDM,4
+67,5,July 2022,Queensland,NDM,5
+68,1,August 2022,Queensland,NDM,1
+69,9,September 2022,Queensland,NDM,9
+70,6,October 2022,Queensland,NDM,6
+71,2,November 2022,Queensland,NDM,2
+72,5,December 2022,Queensland,NDM,5
+73,3,January 2023,Queensland,NDM,3
+74,5,February 2023,Queensland,NDM,5
+75,3,March 2023,Queensland,NDM,3
+76,2,April 2023,Queensland,NDM,2
+77,3,May 2023,Queensland,NDM,3
+79,3,July 2023,Queensland,NDM,3
+80,4,August 2023,Queensland,NDM,4
+81,4,September 2023,Queensland,NDM,4
+82,3,October 2023,Queensland,NDM,3
+83,8,November 2023,Queensland,NDM,8
+84,4,December 2023,Queensland,NDM,4
+85,5,January 2024,Queensland,NDM,5
+86,5,February 2024,Queensland,NDM,5
+87,5,March 2024,Queensland,NDM,5
+88,4,April 2024,Queensland,NDM,4
+89,8,May 2024,Queensland,NDM,8
+90,8,June 2024,Queensland,NDM,8
+91,3,July 2024,Queensland,NDM,3
+92,1,August 2024,Queensland,NDM,1
+93,4,September 2024,Queensland,NDM,4
+94,4,October 2024,Queensland,NDM,4
+95,3,November 2024,Queensland,NDM,3
+96,8,December 2024,Queensland,NDM,8
+97,12,January 2025,Queensland,NDM,12
+98,7,February 2025,Queensland,NDM,7
+99,4,March 2025,Queensland,NDM,4
+100,7,April 2025,Queensland,NDM,7
+101,8,May 2025,Queensland,NDM,8
+102,5,June 2025,Queensland,NDM,5
+103,8,July 2025,Queensland,NDM,8
+104,6,August 2025,Queensland,NDM,6
+105,9,September 2025,Queensland,NDM,9
+19,1,July 2018,Queensland,"NDM, OXA-48-like",1
+20,1,August 2018,Queensland,"NDM, OXA-48-like",1
+25,1,January 2019,Queensland,"NDM, OXA-48-like",1
+31,1,July 2019,Queensland,"NDM, OXA-48-like",1
+34,1,October 2019,Queensland,"NDM, OXA-48-like",1
+38,1,February 2020,Queensland,"NDM, OXA-48-like",1
+44,1,August 2020,Queensland,"NDM, OXA-48-like",1
+50,1,February 2021,Queensland,"NDM, OXA-48-like",1
+62,1,February 2022,Queensland,"NDM, OXA-48-like",1
+65,1,May 2022,Queensland,"NDM, OXA-48-like",1
+67,1,July 2022,Queensland,"NDM, OXA-48-like",1
+69,1,September 2022,Queensland,"NDM, OXA-48-like",1
+72,1,December 2022,Queensland,"NDM, OXA-48-like",1
+73,1,January 2023,Queensland,"NDM, OXA-48-like",1
+74,1,February 2023,Queensland,"NDM, OXA-48-like",1
+75,1,March 2023,Queensland,"NDM, OXA-48-like",1
+76,1,April 2023,Queensland,"NDM, OXA-48-like",1
+80,1,August 2023,Queensland,"NDM, OXA-48-like",1
+90,1,June 2024,Queensland,"NDM, OXA-48-like",1
+92,2,August 2024,Queensland,"NDM, OXA-48-like",2
+93,1,September 2024,Queensland,"NDM, OXA-48-like",1
+94,2,October 2024,Queensland,"NDM, OXA-48-like",2
+95,1,November 2024,Queensland,"NDM, OXA-48-like",1
+96,1,December 2024,Queensland,"NDM, OXA-48-like",1
+97,1,January 2025,Queensland,"NDM, OXA-48-like",1
+98,1,February 2025,Queensland,"NDM, OXA-48-like",1
+99,2,March 2025,Queensland,"NDM, OXA-48-like",2
+102,1,June 2025,Queensland,"NDM, OXA-48-like",1
+103,1,July 2025,Queensland,"NDM, OXA-48-like",1
+39,1,March 2020,Queensland,"NDM, OXA-48-like, armA",1
+103,1,July 2025,Queensland,"NDM, OXA-48-like, armA, rmtB",1
+67,1,July 2022,Queensland,"NDM, OXA-48-like, rmtB",1
+99,1,March 2025,Queensland,"NDM, OXA-48-like, rmtB",1
+103,1,July 2025,Queensland,"NDM, OXA-48-like, rmtB",1
+83,2,November 2023,Queensland,"NDM, OXA-48-like, rmtC",2
+81,1,September 2023,Queensland,"NDM, VIM",1
+95,1,November 2024,Queensland,"NDM, armA",1
+97,1,January 2025,Queensland,"NDM, armA",1
+98,1,February 2025,Queensland,"NDM, armA",1
+6,1,June 2017,Queensland,"NDM, rmtB",1
+15,1,March 2018,Queensland,"NDM, rmtB",1
+21,1,September 2018,Queensland,"NDM, rmtB",1
+23,2,November 2018,Queensland,"NDM, rmtB",2
+24,1,December 2018,Queensland,"NDM, rmtB",1
+33,1,September 2019,Queensland,"NDM, rmtB",1
+50,1,February 2021,Queensland,"NDM, rmtB",1
+77,2,May 2023,Queensland,"NDM, rmtB",2
+84,3,December 2023,Queensland,"NDM, rmtB",3
+85,2,January 2024,Queensland,"NDM, rmtB",2
+86,2,February 2024,Queensland,"NDM, rmtB",2
+88,1,April 2024,Queensland,"NDM, rmtB",1
+92,3,August 2024,Queensland,"NDM, rmtB",3
+95,1,November 2024,Queensland,"NDM, rmtB",1
+101,2,May 2025,Queensland,"NDM, rmtB",2
+76,1,April 2023,Queensland,"NDM, rmtC",1
+82,3,October 2023,Queensland,"NDM, rmtC",3
+88,1,April 2024,Queensland,"NDM, rmtC",1
+34,1,October 2019,Queensland,OXA-23-like,1
+87,1,March 2024,Queensland,OXA-23-like,1
+2,2,February 2017,Queensland,OXA-48-like,2
+3,1,March 2017,Queensland,OXA-48-like,1
+5,19,May 2017,Queensland,OXA-48-like,19
+6,52,June 2017,Queensland,OXA-48-like,52
+7,8,July 2017,Queensland,OXA-48-like,8
+8,1,August 2017,Queensland,OXA-48-like,1
+13,2,January 2018,Queensland,OXA-48-like,2
+16,1,April 2018,Queensland,OXA-48-like,1
+18,1,June 2018,Queensland,OXA-48-like,1
+19,1,July 2018,Queensland,OXA-48-like,1
+20,1,August 2018,Queensland,OXA-48-like,1
+21,1,September 2018,Queensland,OXA-48-like,1
+22,3,October 2018,Queensland,OXA-48-like,3
+25,2,January 2019,Queensland,OXA-48-like,2
+28,1,April 2019,Queensland,OXA-48-like,1
+30,2,June 2019,Queensland,OXA-48-like,2
+31,2,July 2019,Queensland,OXA-48-like,2
+32,3,August 2019,Queensland,OXA-48-like,3
+37,1,January 2020,Queensland,OXA-48-like,1
+38,1,February 2020,Queensland,OXA-48-like,1
+39,1,March 2020,Queensland,OXA-48-like,1
+45,2,September 2020,Queensland,OXA-48-like,2
+50,1,February 2021,Queensland,OXA-48-like,1
+51,1,March 2021,Queensland,OXA-48-like,1
+52,1,April 2021,Queensland,OXA-48-like,1
+53,1,May 2021,Queensland,OXA-48-like,1
+54,2,June 2021,Queensland,OXA-48-like,2
+55,2,July 2021,Queensland,OXA-48-like,2
+56,2,August 2021,Queensland,OXA-48-like,2
+63,1,March 2022,Queensland,OXA-48-like,1
+64,1,April 2022,Queensland,OXA-48-like,1
+65,2,May 2022,Queensland,OXA-48-like,2
+66,1,June 2022,Queensland,OXA-48-like,1
+68,1,August 2022,Queensland,OXA-48-like,1
+69,3,September 2022,Queensland,OXA-48-like,3
+72,1,December 2022,Queensland,OXA-48-like,1
+73,1,January 2023,Queensland,OXA-48-like,1
+75,1,March 2023,Queensland,OXA-48-like,1
+79,1,July 2023,Queensland,OXA-48-like,1
+81,4,September 2023,Queensland,OXA-48-like,4
+83,1,November 2023,Queensland,OXA-48-like,1
+84,1,December 2023,Queensland,OXA-48-like,1
+85,1,January 2024,Queensland,OXA-48-like,1
+88,2,April 2024,Queensland,OXA-48-like,2
+90,3,June 2024,Queensland,OXA-48-like,3
+93,3,September 2024,Queensland,OXA-48-like,3
+94,2,October 2024,Queensland,OXA-48-like,2
+95,4,November 2024,Queensland,OXA-48-like,4
+97,2,January 2025,Queensland,OXA-48-like,2
+98,1,February 2025,Queensland,OXA-48-like,1
+99,1,March 2025,Queensland,OXA-48-like,1
+101,1,May 2025,Queensland,OXA-48-like,1
+102,1,June 2025,Queensland,OXA-48-like,1
+104,1,August 2025,Queensland,OXA-48-like,1
+105,1,September 2025,Queensland,OXA-48-like,1
+94,1,October 2024,Queensland,"OXA-48-like, armA",1
+105,1,September 2025,Queensland,"OXA-48-like, armA",1
+87,1,March 2024,Queensland,"OXA-48-like, rmtB",1
+97,1,January 2025,Queensland,"OXA-48-like, rmtB",1
+98,1,February 2025,Queensland,"OXA-48-like, rmtB",1
+71,1,November 2022,Queensland,"OXA-48-like, rmtF",1
+6,3,June 2017,Queensland,VIM,3
+78,1,June 2023,Queensland,VIM,1
+81,1,September 2023,Queensland,VIM,1
+1,1,January 2017,Queensland,armA,1
+3,1,March 2017,Queensland,armA,1
+19,1,July 2018,Queensland,armA,1
+78,1,June 2023,Queensland,"armA, NDM, rmtB",1
+5,1,May 2017,Queensland,rmtB,1
+8,1,August 2017,Queensland,rmtB,1
+9,1,September 2017,Queensland,rmtB,1
+12,1,December 2017,Queensland,rmtB,1
+16,1,April 2018,Queensland,rmtB,1
+34,1,October 2019,Queensland,rmtB,1
+51,1,March 2021,Queensland,rmtB,1
+101,1,May 2025,Queensland,rmtB,1
+102,1,June 2025,South Australia,GES,1
+36,1,December 2019,South Australia,IMI,1
+59,1,November 2021,South Australia,IMI,1
+97,1,January 2025,South Australia,IMI,1
+50,1,February 2021,South Australia,IMP,1
+53,1,May 2021,South Australia,IMP,1
+65,1,May 2022,South Australia,IMP,1
+75,1,March 2023,South Australia,IMP,1
+21,1,September 2018,South Australia,"IMP, NDM",1
+58,1,October 2021,South Australia,"IMP, NDM",1
+35,1,November 2019,South Australia,KPC,1
+72,2,December 2022,South Australia,KPC,2
+76,1,April 2023,South Australia,KPC,1
+101,1,May 2025,South Australia,"KPC, NDM, OXA-48-like, rmtF, rmtB",1
+80,1,August 2023,South Australia,MCR,1
+1,1,January 2017,South Australia,NDM,1
+2,1,February 2017,South Australia,NDM,1
+4,1,April 2017,South Australia,NDM,1
+8,1,August 2017,South Australia,NDM,1
+9,1,September 2017,South Australia,NDM,1
+17,1,May 2018,South Australia,NDM,1
+18,1,June 2018,South Australia,NDM,1
+19,1,July 2018,South Australia,NDM,1
+21,2,September 2018,South Australia,NDM,2
+22,1,October 2018,South Australia,NDM,1
+25,1,January 2019,South Australia,NDM,1
+26,1,February 2019,South Australia,NDM,1
+27,2,March 2019,South Australia,NDM,2
+29,7,May 2019,South Australia,NDM,7
+30,3,June 2019,South Australia,NDM,3
+32,3,August 2019,South Australia,NDM,3
+33,4,September 2019,South Australia,NDM,4
+34,7,October 2019,South Australia,NDM,7
+35,6,November 2019,South Australia,NDM,6
+36,1,December 2019,South Australia,NDM,1
+40,2,April 2020,South Australia,NDM,2
+42,3,June 2020,South Australia,NDM,3
+43,1,July 2020,South Australia,NDM,1
+44,2,August 2020,South Australia,NDM,2
+45,1,September 2020,South Australia,NDM,1
+47,1,November 2020,South Australia,NDM,1
+48,3,December 2020,South Australia,NDM,3
+50,1,February 2021,South Australia,NDM,1
+51,3,March 2021,South Australia,NDM,3
+52,1,April 2021,South Australia,NDM,1
+53,5,May 2021,South Australia,NDM,5
+54,1,June 2021,South Australia,NDM,1
+56,2,August 2021,South Australia,NDM,2
+58,2,October 2021,South Australia,NDM,2
+62,5,February 2022,South Australia,NDM,5
+63,3,March 2022,South Australia,NDM,3
+64,6,April 2022,South Australia,NDM,6
+65,6,May 2022,South Australia,NDM,6
+66,2,June 2022,South Australia,NDM,2
+67,1,July 2022,South Australia,NDM,1
+68,2,August 2022,South Australia,NDM,2
+69,5,September 2022,South Australia,NDM,5
+72,1,December 2022,South Australia,NDM,1
+73,3,January 2023,South Australia,NDM,3
+75,2,March 2023,South Australia,NDM,2
+76,1,April 2023,South Australia,NDM,1
+77,2,May 2023,South Australia,NDM,2
+78,1,June 2023,South Australia,NDM,1
+80,1,August 2023,South Australia,NDM,1
+81,3,September 2023,South Australia,NDM,3
+82,2,October 2023,South Australia,NDM,2
+83,3,November 2023,South Australia,NDM,3
+84,3,December 2023,South Australia,NDM,3
+85,5,January 2024,South Australia,NDM,5
+86,1,February 2024,South Australia,NDM,1
+87,3,March 2024,South Australia,NDM,3
+88,1,April 2024,South Australia,NDM,1
+90,2,June 2024,South Australia,NDM,2
+91,1,July 2024,South Australia,NDM,1
+92,3,August 2024,South Australia,NDM,3
+93,6,September 2024,South Australia,NDM,6
+94,2,October 2024,South Australia,NDM,2
+95,2,November 2024,South Australia,NDM,2
+96,11,December 2024,South Australia,NDM,11
+97,15,January 2025,South Australia,NDM,15
+98,17,February 2025,South Australia,NDM,17
+99,20,March 2025,South Australia,NDM,20
+100,14,April 2025,South Australia,NDM,14
+101,7,May 2025,South Australia,NDM,7
+102,1,June 2025,South Australia,NDM,1
+103,3,July 2025,South Australia,NDM,3
+104,2,August 2025,South Australia,NDM,2
+105,3,September 2025,South Australia,NDM,3
+18,1,June 2018,South Australia,"NDM, OXA-48-like",1
+23,1,November 2018,South Australia,"NDM, OXA-48-like",1
+74,1,February 2023,South Australia,"NDM, OXA-48-like",1
+76,1,April 2023,South Australia,"NDM, OXA-48-like",1
+79,1,July 2023,South Australia,"NDM, OXA-48-like",1
+83,1,November 2023,South Australia,"NDM, OXA-48-like",1
+94,1,October 2024,South Australia,"NDM, OXA-48-like",1
+97,1,January 2025,South Australia,"NDM, OXA-48-like",1
+105,1,September 2025,South Australia,"NDM, OXA-48-like",1
+17,1,May 2018,South Australia,"NDM, OXA-48-like, rmtB",1
+74,1,February 2023,South Australia,"NDM, OXA-48-like, rmtB",1
+77,1,May 2023,South Australia,"NDM, OXA-48-like, rmtB",1
+81,2,September 2023,South Australia,"NDM, OXA-48-like, rmtB",2
+89,1,May 2024,South Australia,"NDM, OXA-48-like, rmtB",1
+90,1,June 2024,South Australia,"NDM, OXA-48-like, rmtB",1
+94,1,October 2024,South Australia,"NDM, OXA-48-like, rmtB",1
+96,1,December 2024,South Australia,"NDM, OXA-48-like, rmtF",1
+102,1,June 2025,South Australia,"NDM, OXA-48-like, rmtF",1
+26,1,February 2019,South Australia,"NDM, rmtB",1
+36,1,December 2019,South Australia,"NDM, rmtB",1
+52,1,April 2021,South Australia,"NDM, rmtB",1
+76,2,April 2023,South Australia,"NDM, rmtB",2
+79,1,July 2023,South Australia,"NDM, rmtB",1
+80,1,August 2023,South Australia,"NDM, rmtB",1
+81,1,September 2023,South Australia,"NDM, rmtB",1
+87,3,March 2024,South Australia,"NDM, rmtB",3
+88,1,April 2024,South Australia,"NDM, rmtB",1
+89,1,May 2024,South Australia,"NDM, rmtB",1
+91,2,July 2024,South Australia,"NDM, rmtB",2
+94,2,October 2024,South Australia,"NDM, rmtB",2
+95,1,November 2024,South Australia,"NDM, rmtB",1
+96,1,December 2024,South Australia,"NDM, rmtB",1
+98,2,February 2025,South Australia,"NDM, rmtB",2
+103,1,July 2025,South Australia,"NDM, rmtB",1
+96,1,December 2024,South Australia,"NDM, rmtC",1
+17,1,May 2018,South Australia,"NDM, rmtF",1
+25,1,January 2019,South Australia,OXA-48-like,1
+30,2,June 2019,South Australia,OXA-48-like,2
+31,1,July 2019,South Australia,OXA-48-like,1
+33,2,September 2019,South Australia,OXA-48-like,2
+37,1,January 2020,South Australia,OXA-48-like,1
+40,1,April 2020,South Australia,OXA-48-like,1
+41,1,May 2020,South Australia,OXA-48-like,1
+42,1,June 2020,South Australia,OXA-48-like,1
+44,1,August 2020,South Australia,OXA-48-like,1
+45,1,September 2020,South Australia,OXA-48-like,1
+53,2,May 2021,South Australia,OXA-48-like,2
+54,1,June 2021,South Australia,OXA-48-like,1
+58,1,October 2021,South Australia,OXA-48-like,1
+60,1,December 2021,South Australia,OXA-48-like,1
+62,2,February 2022,South Australia,OXA-48-like,2
+63,1,March 2022,South Australia,OXA-48-like,1
+67,1,July 2022,South Australia,OXA-48-like,1
+70,1,October 2022,South Australia,OXA-48-like,1
+72,1,December 2022,South Australia,OXA-48-like,1
+74,3,February 2023,South Australia,OXA-48-like,3
+75,1,March 2023,South Australia,OXA-48-like,1
+78,2,June 2023,South Australia,OXA-48-like,2
+80,2,August 2023,South Australia,OXA-48-like,2
+81,3,September 2023,South Australia,OXA-48-like,3
+82,2,October 2023,South Australia,OXA-48-like,2
+83,1,November 2023,South Australia,OXA-48-like,1
+84,2,December 2023,South Australia,OXA-48-like,2
+85,2,January 2024,South Australia,OXA-48-like,2
+86,1,February 2024,South Australia,OXA-48-like,1
+88,3,April 2024,South Australia,OXA-48-like,3
+92,1,August 2024,South Australia,OXA-48-like,1
+93,2,September 2024,South Australia,OXA-48-like,2
+94,2,October 2024,South Australia,OXA-48-like,2
+95,1,November 2024,South Australia,OXA-48-like,1
+96,3,December 2024,South Australia,OXA-48-like,3
+97,3,January 2025,South Australia,OXA-48-like,3
+98,1,February 2025,South Australia,OXA-48-like,1
+99,1,March 2025,South Australia,OXA-48-like,1
+100,3,April 2025,South Australia,OXA-48-like,3
+101,3,May 2025,South Australia,OXA-48-like,3
+102,2,June 2025,South Australia,OXA-48-like,2
+103,2,July 2025,South Australia,OXA-48-like,2
+104,2,August 2025,South Australia,OXA-48-like,2
+105,4,September 2025,South Australia,OXA-48-like,4
+70,1,October 2022,South Australia,"OXA-48-like, rmtB",1
+47,1,November 2020,South Australia,"OXA-48-like, rmtF",1
+52,1,April 2021,South Australia,"OXA-48-like, rmtF",1
+97,1,January 2025,South Australia,"OXA-48-like, rmtF",1
+96,1,December 2024,South Australia,VIM,1
+91,1,July 2024,South Australia,"VIM, armA",1
+51,2,March 2021,South Australia,rmtB,2
+81,1,September 2023,South Australia,rmtF,1
+24,1,December 2018,Tasmania,IMP,1
+43,1,July 2020,Tasmania,IMP,1
+26,1,February 2019,Tasmania,KPC,1
+34,1,October 2019,Tasmania,KPC,1
+62,1,February 2022,Tasmania,NDM,1
+66,2,June 2022,Tasmania,NDM,2
+69,1,September 2022,Tasmania,NDM,1
+82,2,October 2023,Tasmania,NDM,2
+84,1,December 2023,Tasmania,NDM,1
+86,1,February 2024,Tasmania,NDM,1
+87,1,March 2024,Tasmania,NDM,1
+88,5,April 2024,Tasmania,NDM,5
+89,1,May 2024,Tasmania,NDM,1
+92,1,August 2024,Tasmania,NDM,1
+94,2,October 2024,Tasmania,NDM,2
+100,1,April 2025,Tasmania,NDM,1
+21,1,September 2018,Tasmania,"NDM, OXA-48-like",1
+23,1,November 2018,Tasmania,"NDM, OXA-48-like",1
+21,1,September 2018,Tasmania,"NDM, OXA-48-like, armA, rmtB",1
+46,1,October 2020,Tasmania,"NDM, rmtB",1
+19,1,July 2018,Tasmania,OXA-48-like,1
+34,1,October 2019,Tasmania,OXA-48-like,1
+62,1,February 2022,Tasmania,OXA-48-like,1
+94,1,October 2024,Tasmania,OXA-48-like,1
+100,1,April 2025,Tasmania,OXA-48-like,1
+104,1,August 2025,Tasmania,OXA-48-like,1
+10,2,October 2017,Tasmania,VIM,2
+46,1,October 2020,Tasmania,rmtF,1
+5,1,May 2017,Victoria,FRI,1
+17,1,May 2018,Victoria,GES,1
+89,1,May 2024,Victoria,"GES, KPC",1
+96,1,December 2024,Victoria,"GES, KPC, NDM",1
+4,1,April 2017,Victoria,IMI,1
+12,1,December 2017,Victoria,IMI,1
+22,1,October 2018,Victoria,IMI,1
+23,2,November 2018,Victoria,IMI,2
+28,1,April 2019,Victoria,IMI,1
+31,1,July 2019,Victoria,IMI,1
+32,1,August 2019,Victoria,IMI,1
+35,1,November 2019,Victoria,IMI,1
+37,1,January 2020,Victoria,IMI,1
+38,1,February 2020,Victoria,IMI,1
+43,1,July 2020,Victoria,IMI,1
+53,1,May 2021,Victoria,IMI,1
+59,1,November 2021,Victoria,IMI,1
+64,1,April 2022,Victoria,IMI,1
+75,1,March 2023,Victoria,IMI,1
+83,1,November 2023,Victoria,IMI,1
+87,1,March 2024,Victoria,IMI,1
+88,1,April 2024,Victoria,IMI,1
+93,1,September 2024,Victoria,IMI,1
+94,1,October 2024,Victoria,IMI,1
+102,1,June 2025,Victoria,IMI,1
+103,1,July 2025,Victoria,IMI,1
+1,6,January 2017,Victoria,IMP,6
+2,5,February 2017,Victoria,IMP,5
+3,3,March 2017,Victoria,IMP,3
+4,4,April 2017,Victoria,IMP,4
+5,12,May 2017,Victoria,IMP,12
+6,2,June 2017,Victoria,IMP,2
+7,9,July 2017,Victoria,IMP,9
+8,1,August 2017,Victoria,IMP,1
+9,3,September 2017,Victoria,IMP,3
+10,6,October 2017,Victoria,IMP,6
+11,3,November 2017,Victoria,IMP,3
+12,2,December 2017,Victoria,IMP,2
+13,2,January 2018,Victoria,IMP,2
+14,3,February 2018,Victoria,IMP,3
+15,1,March 2018,Victoria,IMP,1
+16,1,April 2018,Victoria,IMP,1
+17,4,May 2018,Victoria,IMP,4
+18,8,June 2018,Victoria,IMP,8
+19,1,July 2018,Victoria,IMP,1
+20,2,August 2018,Victoria,IMP,2
+21,2,September 2018,Victoria,IMP,2
+22,8,October 2018,Victoria,IMP,8
+23,14,November 2018,Victoria,IMP,14
+24,23,December 2018,Victoria,IMP,23
+25,22,January 2019,Victoria,IMP,22
+26,26,February 2019,Victoria,IMP,26
+27,23,March 2019,Victoria,IMP,23
+28,6,April 2019,Victoria,IMP,6
+29,8,May 2019,Victoria,IMP,8
+30,14,June 2019,Victoria,IMP,14
+31,7,July 2019,Victoria,IMP,7
+32,6,August 2019,Victoria,IMP,6
+33,5,September 2019,Victoria,IMP,5
+34,8,October 2019,Victoria,IMP,8
+35,5,November 2019,Victoria,IMP,5
+36,4,December 2019,Victoria,IMP,4
+37,11,January 2020,Victoria,IMP,11
+38,6,February 2020,Victoria,IMP,6
+39,2,March 2020,Victoria,IMP,2
+40,5,April 2020,Victoria,IMP,5
+41,20,May 2020,Victoria,IMP,20
+42,12,June 2020,Victoria,IMP,12
+43,4,July 2020,Victoria,IMP,4
+44,3,August 2020,Victoria,IMP,3
+45,6,September 2020,Victoria,IMP,6
+46,6,October 2020,Victoria,IMP,6
+47,3,November 2020,Victoria,IMP,3
+48,2,December 2020,Victoria,IMP,2
+49,2,January 2021,Victoria,IMP,2
+50,7,February 2021,Victoria,IMP,7
+51,4,March 2021,Victoria,IMP,4
+52,3,April 2021,Victoria,IMP,3
+53,6,May 2021,Victoria,IMP,6
+54,4,June 2021,Victoria,IMP,4
+55,1,July 2021,Victoria,IMP,1
+56,2,August 2021,Victoria,IMP,2
+57,3,September 2021,Victoria,IMP,3
+58,3,October 2021,Victoria,IMP,3
+59,5,November 2021,Victoria,IMP,5
+60,5,December 2021,Victoria,IMP,5
+61,5,January 2022,Victoria,IMP,5
+62,6,February 2022,Victoria,IMP,6
+63,3,March 2022,Victoria,IMP,3
+64,6,April 2022,Victoria,IMP,6
+65,5,May 2022,Victoria,IMP,5
+66,3,June 2022,Victoria,IMP,3
+67,5,July 2022,Victoria,IMP,5
+68,6,August 2022,Victoria,IMP,6
+69,4,September 2022,Victoria,IMP,4
+70,3,October 2022,Victoria,IMP,3
+71,4,November 2022,Victoria,IMP,4
+72,1,December 2022,Victoria,IMP,1
+73,4,January 2023,Victoria,IMP,4
+75,5,March 2023,Victoria,IMP,5
+76,2,April 2023,Victoria,IMP,2
+77,7,May 2023,Victoria,IMP,7
+79,2,July 2023,Victoria,IMP,2
+80,4,August 2023,Victoria,IMP,4
+81,3,September 2023,Victoria,IMP,3
+82,1,October 2023,Victoria,IMP,1
+83,2,November 2023,Victoria,IMP,2
+84,6,December 2023,Victoria,IMP,6
+85,6,January 2024,Victoria,IMP,6
+86,6,February 2024,Victoria,IMP,6
+87,8,March 2024,Victoria,IMP,8
+88,4,April 2024,Victoria,IMP,4
+89,7,May 2024,Victoria,IMP,7
+90,2,June 2024,Victoria,IMP,2
+91,8,July 2024,Victoria,IMP,8
+92,6,August 2024,Victoria,IMP,6
+93,3,September 2024,Victoria,IMP,3
+94,3,October 2024,Victoria,IMP,3
+95,4,November 2024,Victoria,IMP,4
+97,2,January 2025,Victoria,IMP,2
+98,1,February 2025,Victoria,IMP,1
+99,5,March 2025,Victoria,IMP,5
+100,6,April 2025,Victoria,IMP,6
+101,3,May 2025,Victoria,IMP,3
+102,3,June 2025,Victoria,IMP,3
+103,3,July 2025,Victoria,IMP,3
+104,2,August 2025,Victoria,IMP,2
+24,1,December 2018,Victoria,"IMP, NDM",1
+42,1,June 2020,Victoria,"IMP, NDM",1
+46,1,October 2020,Victoria,"IMP, NDM",1
+56,1,August 2021,Victoria,"IMP, NDM",1
+64,1,April 2022,Victoria,"IMP, NDM",1
+75,1,March 2023,Victoria,"IMP, NDM",1
+79,1,July 2023,Victoria,"IMP, NDM",1
+83,1,November 2023,Victoria,"IMP, NDM",1
+88,1,April 2024,Victoria,"IMP, NDM",1
+89,1,May 2024,Victoria,"IMP, NDM",1
+92,2,August 2024,Victoria,"IMP, NDM",2
+94,1,October 2024,Victoria,"IMP, NDM",1
+97,1,January 2025,Victoria,"IMP, NDM",1
+100,1,April 2025,Victoria,"IMP, NDM",1
+101,1,May 2025,Victoria,"IMP, NDM",1
+6,1,June 2017,Victoria,"IMP, OXA-48-like",1
+55,1,July 2021,Victoria,"IMP, OXA-48-like",1
+44,1,August 2020,Victoria,"IMP, armA",1
+2,2,February 2017,Victoria,KPC,2
+4,1,April 2017,Victoria,KPC,1
+5,5,May 2017,Victoria,KPC,5
+6,1,June 2017,Victoria,KPC,1
+7,3,July 2017,Victoria,KPC,3
+8,2,August 2017,Victoria,KPC,2
+10,1,October 2017,Victoria,KPC,1
+11,3,November 2017,Victoria,KPC,3
+14,4,February 2018,Victoria,KPC,4
+16,6,April 2018,Victoria,KPC,6
+17,1,May 2018,Victoria,KPC,1
+18,2,June 2018,Victoria,KPC,2
+20,3,August 2018,Victoria,KPC,3
+21,1,September 2018,Victoria,KPC,1
+22,1,October 2018,Victoria,KPC,1
+23,1,November 2018,Victoria,KPC,1
+28,3,April 2019,Victoria,KPC,3
+31,2,July 2019,Victoria,KPC,2
+34,1,October 2019,Victoria,KPC,1
+35,1,November 2019,Victoria,KPC,1
+36,3,December 2019,Victoria,KPC,3
+38,1,February 2020,Victoria,KPC,1
+44,1,August 2020,Victoria,KPC,1
+52,3,April 2021,Victoria,KPC,3
+56,1,August 2021,Victoria,KPC,1
+57,1,September 2021,Victoria,KPC,1
+59,1,November 2021,Victoria,KPC,1
+65,1,May 2022,Victoria,KPC,1
+67,1,July 2022,Victoria,KPC,1
+68,2,August 2022,Victoria,KPC,2
+70,2,October 2022,Victoria,KPC,2
+71,4,November 2022,Victoria,KPC,4
+74,2,February 2023,Victoria,KPC,2
+76,1,April 2023,Victoria,KPC,1
+77,1,May 2023,Victoria,KPC,1
+78,2,June 2023,Victoria,KPC,2
+79,1,July 2023,Victoria,KPC,1
+87,1,March 2024,Victoria,KPC,1
+88,1,April 2024,Victoria,KPC,1
+89,3,May 2024,Victoria,KPC,3
+90,3,June 2024,Victoria,KPC,3
+91,1,July 2024,Victoria,KPC,1
+92,1,August 2024,Victoria,KPC,1
+93,3,September 2024,Victoria,KPC,3
+94,2,October 2024,Victoria,KPC,2
+95,1,November 2024,Victoria,KPC,1
+96,2,December 2024,Victoria,KPC,2
+97,1,January 2025,Victoria,KPC,1
+98,1,February 2025,Victoria,KPC,1
+99,1,March 2025,Victoria,KPC,1
+100,3,April 2025,Victoria,KPC,3
+101,2,May 2025,Victoria,KPC,2
+102,1,June 2025,Victoria,KPC,1
+105,3,September 2025,Victoria,KPC,3
+82,2,October 2023,Victoria,"KPC, NDM",2
+92,2,August 2024,Victoria,"KPC, NDM",2
+97,1,January 2025,Victoria,"KPC, NDM",1
+80,1,August 2023,Victoria,"KPC, NDM, OXA-48-like, rmtB",1
+105,1,September 2025,Victoria,"KPC, NDM, rmtB",1
+102,1,June 2025,Victoria,"KPC, OXA-48-like, armA",1
+103,1,July 2025,Victoria,"KPC, OXA-48-like, armA",1
+5,1,May 2017,Victoria,"KPC, rmtB",1
+77,1,May 2023,Victoria,"KPC, rmtB",1
+96,1,December 2024,Victoria,"KPC, rmtB",1
+104,1,August 2025,Victoria,"KPC, rmtB",1
+36,1,December 2019,Victoria,MCR,1
+69,1,September 2022,Victoria,MCR,1
+1,1,January 2017,Victoria,NDM,1
+2,2,February 2017,Victoria,NDM,2
+3,3,March 2017,Victoria,NDM,3
+4,2,April 2017,Victoria,NDM,2
+5,4,May 2017,Victoria,NDM,4
+6,1,June 2017,Victoria,NDM,1
+7,4,July 2017,Victoria,NDM,4
+8,2,August 2017,Victoria,NDM,2
+9,1,September 2017,Victoria,NDM,1
+10,2,October 2017,Victoria,NDM,2
+11,4,November 2017,Victoria,NDM,4
+12,2,December 2017,Victoria,NDM,2
+13,4,January 2018,Victoria,NDM,4
+14,6,February 2018,Victoria,NDM,6
+15,4,March 2018,Victoria,NDM,4
+16,2,April 2018,Victoria,NDM,2
+17,4,May 2018,Victoria,NDM,4
+18,1,June 2018,Victoria,NDM,1
+19,2,July 2018,Victoria,NDM,2
+20,1,August 2018,Victoria,NDM,1
+21,4,September 2018,Victoria,NDM,4
+22,1,October 2018,Victoria,NDM,1
+23,3,November 2018,Victoria,NDM,3
+24,3,December 2018,Victoria,NDM,3
+25,6,January 2019,Victoria,NDM,6
+26,3,February 2019,Victoria,NDM,3
+27,6,March 2019,Victoria,NDM,6
+28,6,April 2019,Victoria,NDM,6
+29,4,May 2019,Victoria,NDM,4
+30,4,June 2019,Victoria,NDM,4
+31,10,July 2019,Victoria,NDM,10
+32,7,August 2019,Victoria,NDM,7
+33,4,September 2019,Victoria,NDM,4
+34,8,October 2019,Victoria,NDM,8
+35,15,November 2019,Victoria,NDM,15
+36,2,December 2019,Victoria,NDM,2
+37,8,January 2020,Victoria,NDM,8
+38,7,February 2020,Victoria,NDM,7
+39,7,March 2020,Victoria,NDM,7
+40,2,April 2020,Victoria,NDM,2
+41,9,May 2020,Victoria,NDM,9
+42,7,June 2020,Victoria,NDM,7
+43,4,July 2020,Victoria,NDM,4
+44,3,August 2020,Victoria,NDM,3
+45,5,September 2020,Victoria,NDM,5
+47,4,November 2020,Victoria,NDM,4
+48,6,December 2020,Victoria,NDM,6
+49,6,January 2021,Victoria,NDM,6
+50,6,February 2021,Victoria,NDM,6
+51,7,March 2021,Victoria,NDM,7
+52,2,April 2021,Victoria,NDM,2
+53,4,May 2021,Victoria,NDM,4
+54,3,June 2021,Victoria,NDM,3
+55,8,July 2021,Victoria,NDM,8
+56,1,August 2021,Victoria,NDM,1
+57,3,September 2021,Victoria,NDM,3
+58,5,October 2021,Victoria,NDM,5
+59,3,November 2021,Victoria,NDM,3
+60,3,December 2021,Victoria,NDM,3
+61,4,January 2022,Victoria,NDM,4
+62,9,February 2022,Victoria,NDM,9
+63,4,March 2022,Victoria,NDM,4
+64,4,April 2022,Victoria,NDM,4
+65,6,May 2022,Victoria,NDM,6
+66,12,June 2022,Victoria,NDM,12
+67,9,July 2022,Victoria,NDM,9
+68,9,August 2022,Victoria,NDM,9
+69,6,September 2022,Victoria,NDM,6
+70,11,October 2022,Victoria,NDM,11
+71,6,November 2022,Victoria,NDM,6
+72,5,December 2022,Victoria,NDM,5
+73,11,January 2023,Victoria,NDM,11
+74,9,February 2023,Victoria,NDM,9
+75,11,March 2023,Victoria,NDM,11
+76,11,April 2023,Victoria,NDM,11
+77,12,May 2023,Victoria,NDM,12
+78,5,June 2023,Victoria,NDM,5
+79,13,July 2023,Victoria,NDM,13
+80,20,August 2023,Victoria,NDM,20
+81,19,September 2023,Victoria,NDM,19
+82,11,October 2023,Victoria,NDM,11
+83,11,November 2023,Victoria,NDM,11
+84,10,December 2023,Victoria,NDM,10
+85,14,January 2024,Victoria,NDM,14
+86,21,February 2024,Victoria,NDM,21
+87,19,March 2024,Victoria,NDM,19
+88,20,April 2024,Victoria,NDM,20
+89,25,May 2024,Victoria,NDM,25
+90,22,June 2024,Victoria,NDM,22
+91,18,July 2024,Victoria,NDM,18
+92,23,August 2024,Victoria,NDM,23
+93,23,September 2024,Victoria,NDM,23
+94,18,October 2024,Victoria,NDM,18
+95,11,November 2024,Victoria,NDM,11
+96,13,December 2024,Victoria,NDM,13
+97,10,January 2025,Victoria,NDM,10
+98,16,February 2025,Victoria,NDM,16
+99,23,March 2025,Victoria,NDM,23
+100,20,April 2025,Victoria,NDM,20
+101,14,May 2025,Victoria,NDM,14
+102,18,June 2025,Victoria,NDM,18
+103,13,July 2025,Victoria,NDM,13
+104,11,August 2025,Victoria,NDM,11
+105,9,September 2025,Victoria,NDM,9
+75,1,March 2023,Victoria,"NDM, MCR",1
+96,1,December 2024,Victoria,"NDM, MCR",1
+3,1,March 2017,Victoria,"NDM, OXA-48-like",1
+4,1,April 2017,Victoria,"NDM, OXA-48-like",1
+26,2,February 2019,Victoria,"NDM, OXA-48-like",2
+33,1,September 2019,Victoria,"NDM, OXA-48-like",1
+42,2,June 2020,Victoria,"NDM, OXA-48-like",2
+45,2,September 2020,Victoria,"NDM, OXA-48-like",2
+49,1,January 2021,Victoria,"NDM, OXA-48-like",1
+59,1,November 2021,Victoria,"NDM, OXA-48-like",1
+63,1,March 2022,Victoria,"NDM, OXA-48-like",1
+65,1,May 2022,Victoria,"NDM, OXA-48-like",1
+68,1,August 2022,Victoria,"NDM, OXA-48-like",1
+72,1,December 2022,Victoria,"NDM, OXA-48-like",1
+74,1,February 2023,Victoria,"NDM, OXA-48-like",1
+76,1,April 2023,Victoria,"NDM, OXA-48-like",1
+81,2,September 2023,Victoria,"NDM, OXA-48-like",2
+85,1,January 2024,Victoria,"NDM, OXA-48-like",1
+86,1,February 2024,Victoria,"NDM, OXA-48-like",1
+95,1,November 2024,Victoria,"NDM, OXA-48-like",1
+96,1,December 2024,Victoria,"NDM, OXA-48-like",1
+97,1,January 2025,Victoria,"NDM, OXA-48-like",1
+98,1,February 2025,Victoria,"NDM, OXA-48-like",1
+99,1,March 2025,Victoria,"NDM, OXA-48-like",1
+100,2,April 2025,Victoria,"NDM, OXA-48-like",2
+101,1,May 2025,Victoria,"NDM, OXA-48-like",1
+103,1,July 2025,Victoria,"NDM, OXA-48-like",1
+104,2,August 2025,Victoria,"NDM, OXA-48-like",2
+105,1,September 2025,Victoria,"NDM, OXA-48-like",1
+5,1,May 2017,Victoria,"NDM, OXA-48-like, armA",1
+79,1,July 2023,Victoria,"NDM, OXA-48-like, armA",1
+80,1,August 2023,Victoria,"NDM, OXA-48-like, armA",1
+82,1,October 2023,Victoria,"NDM, OXA-48-like, armA",1
+83,3,November 2023,Victoria,"NDM, OXA-48-like, armA",3
+86,1,February 2024,Victoria,"NDM, OXA-48-like, armA",1
+93,1,September 2024,Victoria,"NDM, OXA-48-like, armA",1
+98,1,February 2025,Victoria,"NDM, OXA-48-like, armA",1
+101,1,May 2025,Victoria,"NDM, OXA-48-like, armA",1
+95,1,November 2024,Victoria,"NDM, OXA-48-like, armA, rmtB",1
+8,1,August 2017,Victoria,"NDM, OXA-48-like, rmtB",1
+26,2,February 2019,Victoria,"NDM, OXA-48-like, rmtB",2
+30,1,June 2019,Victoria,"NDM, OXA-48-like, rmtB",1
+33,1,September 2019,Victoria,"NDM, OXA-48-like, rmtB",1
+49,1,January 2021,Victoria,"NDM, OXA-48-like, rmtB",1
+65,1,May 2022,Victoria,"NDM, OXA-48-like, rmtB",1
+67,2,July 2022,Victoria,"NDM, OXA-48-like, rmtB",2
+68,1,August 2022,Victoria,"NDM, OXA-48-like, rmtB",1
+69,1,September 2022,Victoria,"NDM, OXA-48-like, rmtB",1
+71,3,November 2022,Victoria,"NDM, OXA-48-like, rmtB",3
+72,1,December 2022,Victoria,"NDM, OXA-48-like, rmtB",1
+74,1,February 2023,Victoria,"NDM, OXA-48-like, rmtB",1
+76,1,April 2023,Victoria,"NDM, OXA-48-like, rmtB",1
+82,2,October 2023,Victoria,"NDM, OXA-48-like, rmtB",2
+86,3,February 2024,Victoria,"NDM, OXA-48-like, rmtB",3
+87,2,March 2024,Victoria,"NDM, OXA-48-like, rmtB",2
+88,2,April 2024,Victoria,"NDM, OXA-48-like, rmtB",2
+94,1,October 2024,Victoria,"NDM, OXA-48-like, rmtB",1
+95,4,November 2024,Victoria,"NDM, OXA-48-like, rmtB",4
+97,2,January 2025,Victoria,"NDM, OXA-48-like, rmtB",2
+99,1,March 2025,Victoria,"NDM, OXA-48-like, rmtB",1
+100,1,April 2025,Victoria,"NDM, OXA-48-like, rmtB",1
+101,2,May 2025,Victoria,"NDM, OXA-48-like, rmtB",2
+104,2,August 2025,Victoria,"NDM, OXA-48-like, rmtB",2
+105,2,September 2025,Victoria,"NDM, OXA-48-like, rmtB",2
+74,1,February 2023,Victoria,"NDM, OXA-48-like, rmtB, rmtF",1
+82,2,October 2023,Victoria,"NDM, OXA-48-like, rmtB, rmtF",2
+89,1,May 2024,Victoria,"NDM, OXA-48-like, rmtB, rmtF",1
+90,1,June 2024,Victoria,"NDM, OXA-48-like, rmtB, rmtF",1
+102,1,June 2025,Victoria,"NDM, OXA-48-like, rmtB, rmtF",1
+37,1,January 2020,Victoria,"NDM, OXA-48-like, rmtC",1
+64,1,April 2022,Victoria,"NDM, OXA-48-like, rmtC",1
+98,1,February 2025,Victoria,"NDM, OXA-48-like, rmtC",1
+77,1,May 2023,Victoria,"NDM, OXA-48-like, rmtF",1
+84,1,December 2023,Victoria,"NDM, OXA-48-like, rmtF",1
+87,1,March 2024,Victoria,"NDM, OXA-48-like, rmtF",1
+95,1,November 2024,Victoria,"NDM, OXA-48-like, rmtF",1
+97,2,January 2025,Victoria,"NDM, OXA-48-like, rmtF",2
+105,1,September 2025,Victoria,"NDM, OXA-48-like, rmtF",1
+9,1,September 2017,Victoria,"NDM, VIM",1
+26,1,February 2019,Victoria,"NDM, armA",1
+30,1,June 2019,Victoria,"NDM, armA",1
+38,2,February 2020,Victoria,"NDM, armA",2
+45,1,September 2020,Victoria,"NDM, armA",1
+50,2,February 2021,Victoria,"NDM, armA",2
+55,1,July 2021,Victoria,"NDM, armA",1
+78,1,June 2023,Victoria,"NDM, armA",1
+82,2,October 2023,Victoria,"NDM, armA",2
+84,1,December 2023,Victoria,"NDM, armA",1
+85,1,January 2024,Victoria,"NDM, armA",1
+86,2,February 2024,Victoria,"NDM, armA",2
+98,1,February 2025,Victoria,"NDM, armA",1
+104,1,August 2025,Victoria,"NDM, armA",1
+65,1,May 2022,Victoria,"NDM, armA, rmtF",1
+3,1,March 2017,Victoria,"NDM, rmtB",1
+4,1,April 2017,Victoria,"NDM, rmtB",1
+5,1,May 2017,Victoria,"NDM, rmtB",1
+6,1,June 2017,Victoria,"NDM, rmtB",1
+7,2,July 2017,Victoria,"NDM, rmtB",2
+8,1,August 2017,Victoria,"NDM, rmtB",1
+10,1,October 2017,Victoria,"NDM, rmtB",1
+11,1,November 2017,Victoria,"NDM, rmtB",1
+17,1,May 2018,Victoria,"NDM, rmtB",1
+19,1,July 2018,Victoria,"NDM, rmtB",1
+20,2,August 2018,Victoria,"NDM, rmtB",2
+21,3,September 2018,Victoria,"NDM, rmtB",3
+22,1,October 2018,Victoria,"NDM, rmtB",1
+23,1,November 2018,Victoria,"NDM, rmtB",1
+25,2,January 2019,Victoria,"NDM, rmtB",2
+26,1,February 2019,Victoria,"NDM, rmtB",1
+27,1,March 2019,Victoria,"NDM, rmtB",1
+28,2,April 2019,Victoria,"NDM, rmtB",2
+36,1,December 2019,Victoria,"NDM, rmtB",1
+38,2,February 2020,Victoria,"NDM, rmtB",2
+40,1,April 2020,Victoria,"NDM, rmtB",1
+42,1,June 2020,Victoria,"NDM, rmtB",1
+48,1,December 2020,Victoria,"NDM, rmtB",1
+49,1,January 2021,Victoria,"NDM, rmtB",1
+65,1,May 2022,Victoria,"NDM, rmtB",1
+66,1,June 2022,Victoria,"NDM, rmtB",1
+67,2,July 2022,Victoria,"NDM, rmtB",2
+69,1,September 2022,Victoria,"NDM, rmtB",1
+71,2,November 2022,Victoria,"NDM, rmtB",2
+72,3,December 2022,Victoria,"NDM, rmtB",3
+73,2,January 2023,Victoria,"NDM, rmtB",2
+74,3,February 2023,Victoria,"NDM, rmtB",3
+75,1,March 2023,Victoria,"NDM, rmtB",1
+76,1,April 2023,Victoria,"NDM, rmtB",1
+77,3,May 2023,Victoria,"NDM, rmtB",3
+78,1,June 2023,Victoria,"NDM, rmtB",1
+79,1,July 2023,Victoria,"NDM, rmtB",1
+80,5,August 2023,Victoria,"NDM, rmtB",5
+82,5,October 2023,Victoria,"NDM, rmtB",5
+83,1,November 2023,Victoria,"NDM, rmtB",1
+84,1,December 2023,Victoria,"NDM, rmtB",1
+85,3,January 2024,Victoria,"NDM, rmtB",3
+86,1,February 2024,Victoria,"NDM, rmtB",1
+87,1,March 2024,Victoria,"NDM, rmtB",1
+88,2,April 2024,Victoria,"NDM, rmtB",2
+89,3,May 2024,Victoria,"NDM, rmtB",3
+90,3,June 2024,Victoria,"NDM, rmtB",3
+91,3,July 2024,Victoria,"NDM, rmtB",3
+92,1,August 2024,Victoria,"NDM, rmtB",1
+93,2,September 2024,Victoria,"NDM, rmtB",2
+94,2,October 2024,Victoria,"NDM, rmtB",2
+95,3,November 2024,Victoria,"NDM, rmtB",3
+96,2,December 2024,Victoria,"NDM, rmtB",2
+98,5,February 2025,Victoria,"NDM, rmtB",5
+99,6,March 2025,Victoria,"NDM, rmtB",6
+100,2,April 2025,Victoria,"NDM, rmtB",2
+101,1,May 2025,Victoria,"NDM, rmtB",1
+102,1,June 2025,Victoria,"NDM, rmtB",1
+103,2,July 2025,Victoria,"NDM, rmtB",2
+104,4,August 2025,Victoria,"NDM, rmtB",4
+12,1,December 2017,Victoria,"NDM, rmtB, rmtC",1
+94,1,October 2024,Victoria,"NDM, rmtB, rmtF",1
+4,1,April 2017,Victoria,"NDM, rmtC",1
+7,1,July 2017,Victoria,"NDM, rmtC",1
+10,1,October 2017,Victoria,"NDM, rmtC",1
+19,1,July 2018,Victoria,"NDM, rmtC",1
+22,1,October 2018,Victoria,"NDM, rmtC",1
+23,1,November 2018,Victoria,"NDM, rmtC",1
+25,1,January 2019,Victoria,"NDM, rmtC",1
+44,1,August 2020,Victoria,"NDM, rmtC",1
+48,1,December 2020,Victoria,"NDM, rmtC",1
+75,1,March 2023,Victoria,"NDM, rmtC",1
+80,1,August 2023,Victoria,"NDM, rmtC",1
+90,1,June 2024,Victoria,"NDM, rmtC",1
+100,1,April 2025,Victoria,"NDM, rmtC",1
+64,1,April 2022,Victoria,"NDM, rmtF",1
+83,1,November 2023,Victoria,"NDM, rmtF",1
+87,2,March 2024,Victoria,"NDM, rmtF",2
+88,1,April 2024,Victoria,"NDM, rmtF",1
+93,1,September 2024,Victoria,"NDM, rmtF",1
+94,1,October 2024,Victoria,"NDM, rmtF",1
+98,1,February 2025,Victoria,"NDM, rmtF",1
+100,1,April 2025,Victoria,"NDM, rmtF",1
+103,1,July 2025,Victoria,"NDM, rmtF",1
+4,1,April 2017,Victoria,OXA-23-like,1
+16,1,April 2018,Victoria,OXA-23-like,1
+19,1,July 2018,Victoria,OXA-23-like,1
+26,1,February 2019,Victoria,OXA-23-like,1
+32,1,August 2019,Victoria,OXA-23-like,1
+38,1,February 2020,Victoria,OXA-23-like,1
+50,1,February 2021,Victoria,OXA-23-like,1
+52,1,April 2021,Victoria,OXA-23-like,1
+54,1,June 2021,Victoria,OXA-23-like,1
+55,1,July 2021,Victoria,OXA-23-like,1
+57,1,September 2021,Victoria,OXA-23-like,1
+58,1,October 2021,Victoria,OXA-23-like,1
+70,1,October 2022,Victoria,OXA-23-like,1
+73,1,January 2023,Victoria,OXA-23-like,1
+76,1,April 2023,Victoria,OXA-23-like,1
+90,2,June 2024,Victoria,OXA-23-like,2
+92,1,August 2024,Victoria,OXA-23-like,1
+97,1,January 2025,Victoria,OXA-23-like,1
+104,1,August 2025,Victoria,OXA-23-like,1
+1,2,January 2017,Victoria,OXA-48-like,2
+2,2,February 2017,Victoria,OXA-48-like,2
+4,1,April 2017,Victoria,OXA-48-like,1
+5,1,May 2017,Victoria,OXA-48-like,1
+6,1,June 2017,Victoria,OXA-48-like,1
+7,1,July 2017,Victoria,OXA-48-like,1
+8,3,August 2017,Victoria,OXA-48-like,3
+9,2,September 2017,Victoria,OXA-48-like,2
+10,3,October 2017,Victoria,OXA-48-like,3
+11,1,November 2017,Victoria,OXA-48-like,1
+12,5,December 2017,Victoria,OXA-48-like,5
+13,4,January 2018,Victoria,OXA-48-like,4
+14,1,February 2018,Victoria,OXA-48-like,1
+15,6,March 2018,Victoria,OXA-48-like,6
+16,4,April 2018,Victoria,OXA-48-like,4
+17,4,May 2018,Victoria,OXA-48-like,4
+18,4,June 2018,Victoria,OXA-48-like,4
+19,2,July 2018,Victoria,OXA-48-like,2
+20,5,August 2018,Victoria,OXA-48-like,5
+22,1,October 2018,Victoria,OXA-48-like,1
+23,1,November 2018,Victoria,OXA-48-like,1
+24,2,December 2018,Victoria,OXA-48-like,2
+26,3,February 2019,Victoria,OXA-48-like,3
+27,3,March 2019,Victoria,OXA-48-like,3
+29,4,May 2019,Victoria,OXA-48-like,4
+30,5,June 2019,Victoria,OXA-48-like,5
+31,4,July 2019,Victoria,OXA-48-like,4
+32,6,August 2019,Victoria,OXA-48-like,6
+33,8,September 2019,Victoria,OXA-48-like,8
+34,7,October 2019,Victoria,OXA-48-like,7
+35,4,November 2019,Victoria,OXA-48-like,4
+36,4,December 2019,Victoria,OXA-48-like,4
+37,3,January 2020,Victoria,OXA-48-like,3
+38,2,February 2020,Victoria,OXA-48-like,2
+39,3,March 2020,Victoria,OXA-48-like,3
+40,3,April 2020,Victoria,OXA-48-like,3
+41,1,May 2020,Victoria,OXA-48-like,1
+42,7,June 2020,Victoria,OXA-48-like,7
+46,1,October 2020,Victoria,OXA-48-like,1
+47,3,November 2020,Victoria,OXA-48-like,3
+48,1,December 2020,Victoria,OXA-48-like,1
+50,1,February 2021,Victoria,OXA-48-like,1
+52,2,April 2021,Victoria,OXA-48-like,2
+53,1,May 2021,Victoria,OXA-48-like,1
+56,1,August 2021,Victoria,OXA-48-like,1
+59,1,November 2021,Victoria,OXA-48-like,1
+60,3,December 2021,Victoria,OXA-48-like,3
+62,1,February 2022,Victoria,OXA-48-like,1
+63,1,March 2022,Victoria,OXA-48-like,1
+64,1,April 2022,Victoria,OXA-48-like,1
+66,1,June 2022,Victoria,OXA-48-like,1
+67,2,July 2022,Victoria,OXA-48-like,2
+69,3,September 2022,Victoria,OXA-48-like,3
+70,1,October 2022,Victoria,OXA-48-like,1
+71,3,November 2022,Victoria,OXA-48-like,3
+72,4,December 2022,Victoria,OXA-48-like,4
+73,4,January 2023,Victoria,OXA-48-like,4
+74,5,February 2023,Victoria,OXA-48-like,5
+75,4,March 2023,Victoria,OXA-48-like,4
+76,6,April 2023,Victoria,OXA-48-like,6
+77,5,May 2023,Victoria,OXA-48-like,5
+78,4,June 2023,Victoria,OXA-48-like,4
+79,21,July 2023,Victoria,OXA-48-like,21
+80,17,August 2023,Victoria,OXA-48-like,17
+81,14,September 2023,Victoria,OXA-48-like,14
+82,12,October 2023,Victoria,OXA-48-like,12
+83,4,November 2023,Victoria,OXA-48-like,4
+84,3,December 2023,Victoria,OXA-48-like,3
+85,6,January 2024,Victoria,OXA-48-like,6
+86,6,February 2024,Victoria,OXA-48-like,6
+87,8,March 2024,Victoria,OXA-48-like,8
+88,6,April 2024,Victoria,OXA-48-like,6
+89,5,May 2024,Victoria,OXA-48-like,5
+90,5,June 2024,Victoria,OXA-48-like,5
+91,10,July 2024,Victoria,OXA-48-like,10
+92,7,August 2024,Victoria,OXA-48-like,7
+93,8,September 2024,Victoria,OXA-48-like,8
+94,6,October 2024,Victoria,OXA-48-like,6
+95,6,November 2024,Victoria,OXA-48-like,6
+96,4,December 2024,Victoria,OXA-48-like,4
+97,9,January 2025,Victoria,OXA-48-like,9
+98,11,February 2025,Victoria,OXA-48-like,11
+99,15,March 2025,Victoria,OXA-48-like,15
+100,7,April 2025,Victoria,OXA-48-like,7
+101,8,May 2025,Victoria,OXA-48-like,8
+102,7,June 2025,Victoria,OXA-48-like,7
+103,5,July 2025,Victoria,OXA-48-like,5
+104,3,August 2025,Victoria,OXA-48-like,3
+105,12,September 2025,Victoria,OXA-48-like,12
+71,1,November 2022,Victoria,"OXA-48-like, MCR",1
+3,1,March 2017,Victoria,"OXA-48-like, armA",1
+7,1,July 2017,Victoria,"OXA-48-like, armA",1
+10,1,October 2017,Victoria,"OXA-48-like, armA",1
+18,1,June 2018,Victoria,"OXA-48-like, armA",1
+19,1,July 2018,Victoria,"OXA-48-like, armA",1
+20,1,August 2018,Victoria,"OXA-48-like, armA",1
+21,1,September 2018,Victoria,"OXA-48-like, armA",1
+37,1,January 2020,Victoria,"OXA-48-like, armA",1
+39,1,March 2020,Victoria,"OXA-48-like, armA",1
+65,1,May 2022,Victoria,"OXA-48-like, armA",1
+85,1,January 2024,Victoria,"OXA-48-like, armA",1
+87,1,March 2024,Victoria,"OXA-48-like, armA",1
+91,1,July 2024,Victoria,"OXA-48-like, armA",1
+95,1,November 2024,Victoria,"OXA-48-like, armA",1
+104,1,August 2025,Victoria,"OXA-48-like, armA",1
+27,1,March 2019,Victoria,"OXA-48-like, rmtB",1
+29,1,May 2019,Victoria,"OXA-48-like, rmtB",1
+30,2,June 2019,Victoria,"OXA-48-like, rmtB",2
+66,1,June 2022,Victoria,"OXA-48-like, rmtB",1
+68,1,August 2022,Victoria,"OXA-48-like, rmtB",1
+72,1,December 2022,Victoria,"OXA-48-like, rmtB",1
+83,1,November 2023,Victoria,"OXA-48-like, rmtB",1
+93,1,September 2024,Victoria,"OXA-48-like, rmtB",1
+97,1,January 2025,Victoria,"OXA-48-like, rmtB",1
+72,1,December 2022,Victoria,"OXA-48-like, rmtB, rmtF",1
+87,1,March 2024,Victoria,"OXA-48-like, rmtB, rmtF",1
+90,1,June 2024,Victoria,"OXA-48-like, rmtB, rmtF",1
+4,1,April 2017,Victoria,"OXA-48-like, rmtF",1
+9,1,September 2017,Victoria,"OXA-48-like, rmtF",1
+27,1,March 2019,Victoria,"OXA-48-like, rmtF",1
+28,2,April 2019,Victoria,"OXA-48-like, rmtF",2
+29,1,May 2019,Victoria,"OXA-48-like, rmtF",1
+30,2,June 2019,Victoria,"OXA-48-like, rmtF",2
+41,1,May 2020,Victoria,"OXA-48-like, rmtF",1
+70,1,October 2022,Victoria,"OXA-48-like, rmtF",1
+74,1,February 2023,Victoria,"OXA-48-like, rmtF",1
+77,1,May 2023,Victoria,"OXA-48-like, rmtF",1
+78,1,June 2023,Victoria,"OXA-48-like, rmtF",1
+79,1,July 2023,Victoria,"OXA-48-like, rmtF",1
+89,2,May 2024,Victoria,"OXA-48-like, rmtF",2
+105,1,September 2025,Victoria,"OXA-48-like, rmtF",1
+22,1,October 2018,Victoria,SME,1
+32,1,August 2019,Victoria,SME,1
+48,1,December 2020,Victoria,SME,1
+81,1,September 2023,Victoria,SME,1
+41,2,May 2020,Victoria,VIM,2
+46,1,October 2020,Victoria,VIM,1
+71,1,November 2022,Victoria,VIM,1
+82,1,October 2023,Victoria,VIM,1
+9,1,September 2017,Victoria,"VIM, rmtB",1
+92,2,August 2024,Victoria,"VIM, rmtB",2
+5,1,May 2017,Victoria,armA,1
+10,2,October 2017,Victoria,armA,2
+11,1,November 2017,Victoria,armA,1
+22,1,October 2018,Victoria,armA,1
+26,1,February 2019,Victoria,armA,1
+29,2,May 2019,Victoria,armA,2
+51,1,March 2021,Victoria,armA,1
+52,1,April 2021,Victoria,armA,1
+65,1,May 2022,Victoria,armA,1
+69,1,September 2022,Victoria,armA,1
+71,1,November 2022,Victoria,armA,1
+73,1,January 2023,Victoria,armA,1
+77,1,May 2023,Victoria,armA,1
+81,1,September 2023,Victoria,armA,1
+84,1,December 2023,Victoria,armA,1
+88,1,April 2024,Victoria,armA,1
+89,1,May 2024,Victoria,armA,1
+75,1,March 2023,Victoria,"armA, NDM, rmtB",1
+95,1,November 2024,Victoria,"armA, NDM, rmtB",1
+105,1,September 2025,Victoria,"armA, NDM, rmtB",1
+81,1,September 2023,Victoria,"armA, NDM, rmtF",1
+3,2,March 2017,Victoria,rmtB,2
+5,1,May 2017,Victoria,rmtB,1
+7,1,July 2017,Victoria,rmtB,1
+11,1,November 2017,Victoria,rmtB,1
+15,1,March 2018,Victoria,rmtB,1
+18,1,June 2018,Victoria,rmtB,1
+19,1,July 2018,Victoria,rmtB,1
+21,1,September 2018,Victoria,rmtB,1
+72,1,December 2022,Victoria,rmtB,1
+73,1,January 2023,Victoria,rmtB,1
+78,2,June 2023,Victoria,rmtB,2
+79,2,July 2023,Victoria,rmtB,2
+82,1,October 2023,Victoria,rmtB,1
+87,1,March 2024,Victoria,rmtB,1
+91,2,July 2024,Victoria,rmtB,2
+92,1,August 2024,Victoria,rmtB,1
+97,1,January 2025,Victoria,rmtB,1
+105,1,September 2025,Victoria,rmtB,1
+3,1,March 2017,Victoria,rmtC,1
+11,1,November 2017,Victoria,rmtC,1
+17,1,May 2018,Victoria,rmtC,1
+20,1,August 2018,Victoria,rmtC,1
+28,1,April 2019,Victoria,rmtC,1
+75,1,March 2023,Victoria,rmtC,1
+86,1,February 2024,Victoria,rmtC,1
+4,1,April 2017,Victoria,rmtF,1
+86,1,February 2024,Western Australia,IMI,1
+103,1,July 2025,Western Australia,IMI,1
+1,4,January 2017,Western Australia,IMP,4
+2,1,February 2017,Western Australia,IMP,1
+3,2,March 2017,Western Australia,IMP,2
+4,1,April 2017,Western Australia,IMP,1
+5,2,May 2017,Western Australia,IMP,2
+6,3,June 2017,Western Australia,IMP,3
+9,1,September 2017,Western Australia,IMP,1
+10,5,October 2017,Western Australia,IMP,5
+12,1,December 2017,Western Australia,IMP,1
+13,3,January 2018,Western Australia,IMP,3
+14,2,February 2018,Western Australia,IMP,2
+15,2,March 2018,Western Australia,IMP,2
+16,7,April 2018,Western Australia,IMP,7
+18,3,June 2018,Western Australia,IMP,3
+20,1,August 2018,Western Australia,IMP,1
+21,4,September 2018,Western Australia,IMP,4
+23,3,November 2018,Western Australia,IMP,3
+24,1,December 2018,Western Australia,IMP,1
+25,1,January 2019,Western Australia,IMP,1
+26,1,February 2019,Western Australia,IMP,1
+27,2,March 2019,Western Australia,IMP,2
+28,1,April 2019,Western Australia,IMP,1
+29,2,May 2019,Western Australia,IMP,2
+31,2,July 2019,Western Australia,IMP,2
+32,1,August 2019,Western Australia,IMP,1
+33,3,September 2019,Western Australia,IMP,3
+36,1,December 2019,Western Australia,IMP,1
+37,1,January 2020,Western Australia,IMP,1
+38,3,February 2020,Western Australia,IMP,3
+39,1,March 2020,Western Australia,IMP,1
+40,2,April 2020,Western Australia,IMP,2
+41,2,May 2020,Western Australia,IMP,2
+42,3,June 2020,Western Australia,IMP,3
+44,2,August 2020,Western Australia,IMP,2
+45,3,September 2020,Western Australia,IMP,3
+46,2,October 2020,Western Australia,IMP,2
+48,1,December 2020,Western Australia,IMP,1
+50,1,February 2021,Western Australia,IMP,1
+52,1,April 2021,Western Australia,IMP,1
+53,3,May 2021,Western Australia,IMP,3
+54,2,June 2021,Western Australia,IMP,2
+55,1,July 2021,Western Australia,IMP,1
+56,3,August 2021,Western Australia,IMP,3
+58,4,October 2021,Western Australia,IMP,4
+59,1,November 2021,Western Australia,IMP,1
+60,1,December 2021,Western Australia,IMP,1
+62,2,February 2022,Western Australia,IMP,2
+63,1,March 2022,Western Australia,IMP,1
+65,1,May 2022,Western Australia,IMP,1
+66,1,June 2022,Western Australia,IMP,1
+67,2,July 2022,Western Australia,IMP,2
+68,1,August 2022,Western Australia,IMP,1
+69,2,September 2022,Western Australia,IMP,2
+70,3,October 2022,Western Australia,IMP,3
+71,1,November 2022,Western Australia,IMP,1
+72,1,December 2022,Western Australia,IMP,1
+73,3,January 2023,Western Australia,IMP,3
+74,2,February 2023,Western Australia,IMP,2
+75,1,March 2023,Western Australia,IMP,1
+76,4,April 2023,Western Australia,IMP,4
+77,2,May 2023,Western Australia,IMP,2
+78,2,June 2023,Western Australia,IMP,2
+81,1,September 2023,Western Australia,IMP,1
+82,2,October 2023,Western Australia,IMP,2
+83,1,November 2023,Western Australia,IMP,1
+84,4,December 2023,Western Australia,IMP,4
+85,2,January 2024,Western Australia,IMP,2
+86,4,February 2024,Western Australia,IMP,4
+87,2,March 2024,Western Australia,IMP,2
+88,1,April 2024,Western Australia,IMP,1
+89,4,May 2024,Western Australia,IMP,4
+90,1,June 2024,Western Australia,IMP,1
+92,4,August 2024,Western Australia,IMP,4
+93,3,September 2024,Western Australia,IMP,3
+94,3,October 2024,Western Australia,IMP,3
+95,3,November 2024,Western Australia,IMP,3
+96,3,December 2024,Western Australia,IMP,3
+97,3,January 2025,Western Australia,IMP,3
+98,3,February 2025,Western Australia,IMP,3
+99,1,March 2025,Western Australia,IMP,1
+100,2,April 2025,Western Australia,IMP,2
+101,3,May 2025,Western Australia,IMP,3
+102,5,June 2025,Western Australia,IMP,5
+103,2,July 2025,Western Australia,IMP,2
+104,2,August 2025,Western Australia,IMP,2
+105,2,September 2025,Western Australia,IMP,2
+45,1,September 2020,Western Australia,"IMP, NDM",1
+45,1,September 2020,Western Australia,"IMP, NDM, MCR",1
+42,1,June 2020,Western Australia,"IMP, OXA-48-like",1
+81,1,September 2023,Western Australia,"IMP, VIM",1
+53,1,May 2021,Western Australia,KPC,1
+86,1,February 2024,Western Australia,KPC,1
+94,1,October 2024,Western Australia,KPC,1
+104,1,August 2025,Western Australia,KPC,1
+62,1,February 2022,Western Australia,"KPC, rmtB",1
+2,1,February 2017,Western Australia,NDM,1
+4,1,April 2017,Western Australia,NDM,1
+5,1,May 2017,Western Australia,NDM,1
+7,1,July 2017,Western Australia,NDM,1
+8,1,August 2017,Western Australia,NDM,1
+10,1,October 2017,Western Australia,NDM,1
+13,1,January 2018,Western Australia,NDM,1
+14,1,February 2018,Western Australia,NDM,1
+16,2,April 2018,Western Australia,NDM,2
+17,3,May 2018,Western Australia,NDM,3
+18,2,June 2018,Western Australia,NDM,2
+21,1,September 2018,Western Australia,NDM,1
+23,3,November 2018,Western Australia,NDM,3
+27,1,March 2019,Western Australia,NDM,1
+29,1,May 2019,Western Australia,NDM,1
+31,1,July 2019,Western Australia,NDM,1
+32,1,August 2019,Western Australia,NDM,1
+33,1,September 2019,Western Australia,NDM,1
+34,1,October 2019,Western Australia,NDM,1
+35,1,November 2019,Western Australia,NDM,1
+36,2,December 2019,Western Australia,NDM,2
+39,1,March 2020,Western Australia,NDM,1
+40,2,April 2020,Western Australia,NDM,2
+46,1,October 2020,Western Australia,NDM,1
+48,1,December 2020,Western Australia,NDM,1
+51,1,March 2021,Western Australia,NDM,1
+52,1,April 2021,Western Australia,NDM,1
+54,1,June 2021,Western Australia,NDM,1
+57,1,September 2021,Western Australia,NDM,1
+58,1,October 2021,Western Australia,NDM,1
+66,1,June 2022,Western Australia,NDM,1
+67,1,July 2022,Western Australia,NDM,1
+68,2,August 2022,Western Australia,NDM,2
+69,3,September 2022,Western Australia,NDM,3
+70,1,October 2022,Western Australia,NDM,1
+71,1,November 2022,Western Australia,NDM,1
+73,2,January 2023,Western Australia,NDM,2
+76,2,April 2023,Western Australia,NDM,2
+77,2,May 2023,Western Australia,NDM,2
+78,1,June 2023,Western Australia,NDM,1
+80,5,August 2023,Western Australia,NDM,5
+81,4,September 2023,Western Australia,NDM,4
+83,1,November 2023,Western Australia,NDM,1
+84,1,December 2023,Western Australia,NDM,1
+85,2,January 2024,Western Australia,NDM,2
+86,3,February 2024,Western Australia,NDM,3
+87,1,March 2024,Western Australia,NDM,1
+88,2,April 2024,Western Australia,NDM,2
+91,3,July 2024,Western Australia,NDM,3
+92,1,August 2024,Western Australia,NDM,1
+93,1,September 2024,Western Australia,NDM,1
+94,3,October 2024,Western Australia,NDM,3
+95,1,November 2024,Western Australia,NDM,1
+96,2,December 2024,Western Australia,NDM,2
+97,1,January 2025,Western Australia,NDM,1
+98,2,February 2025,Western Australia,NDM,2
+99,3,March 2025,Western Australia,NDM,3
+100,2,April 2025,Western Australia,NDM,2
+101,3,May 2025,Western Australia,NDM,3
+102,4,June 2025,Western Australia,NDM,4
+103,1,July 2025,Western Australia,NDM,1
+104,3,August 2025,Western Australia,NDM,3
+105,5,September 2025,Western Australia,NDM,5
+20,1,August 2018,Western Australia,"NDM, OXA-48-like",1
+38,1,February 2020,Western Australia,"NDM, OXA-48-like",1
+55,1,July 2021,Western Australia,"NDM, OXA-48-like",1
+64,1,April 2022,Western Australia,"NDM, OXA-48-like",1
+67,1,July 2022,Western Australia,"NDM, OXA-48-like",1
+85,1,January 2024,Western Australia,"NDM, OXA-48-like",1
+93,1,September 2024,Western Australia,"NDM, OXA-48-like",1
+99,1,March 2025,Western Australia,"NDM, OXA-48-like",1
+84,1,December 2023,Western Australia,"NDM, OXA-48-like, armA",1
+97,1,January 2025,Western Australia,"NDM, OXA-48-like, armA, rmtB",1
+14,1,February 2018,Western Australia,"NDM, OXA-48-like, rmtB",1
+37,1,January 2020,Western Australia,"NDM, OXA-48-like, rmtB",1
+69,1,September 2022,Western Australia,"NDM, OXA-48-like, rmtB",1
+76,1,April 2023,Western Australia,"NDM, OXA-48-like, rmtB",1
+85,1,January 2024,Western Australia,"NDM, OXA-48-like, rmtB",1
+99,2,March 2025,Western Australia,"NDM, OXA-48-like, rmtB",2
+97,1,January 2025,Western Australia,"NDM, OXA-48-like, rmtB, rmtF",1
+105,1,September 2025,Western Australia,"NDM, OXA-48-like, rmtB, rmtF",1
+104,1,August 2025,Western Australia,"NDM, OXA-48-like, rmtF",1
+81,1,September 2023,Western Australia,"NDM, VIM",1
+13,1,January 2018,Western Australia,"NDM, rmtB",1
+26,1,February 2019,Western Australia,"NDM, rmtB",1
+67,1,July 2022,Western Australia,"NDM, rmtB",1
+68,1,August 2022,Western Australia,"NDM, rmtB",1
+75,1,March 2023,Western Australia,"NDM, rmtB",1
+78,1,June 2023,Western Australia,"NDM, rmtB",1
+80,1,August 2023,Western Australia,"NDM, rmtB",1
+92,1,August 2024,Western Australia,"NDM, rmtB",1
+97,1,January 2025,Western Australia,"NDM, rmtB",1
+99,1,March 2025,Western Australia,"NDM, rmtB",1
+101,3,May 2025,Western Australia,"NDM, rmtB",3
+73,1,January 2023,Western Australia,"NDM, rmtB, rmtF",1
+91,1,July 2024,Western Australia,"NDM, rmtB, rmtF",1
+1,2,January 2017,Western Australia,"NDM, rmtC",2
+29,1,May 2019,Western Australia,"NDM, rmtC",1
+95,1,November 2024,Western Australia,"NDM, rmtC",1
+70,1,October 2022,Western Australia,"NDM, rmtF",1
+93,1,September 2024,Western Australia,"NDM, rmtF",1
+100,1,April 2025,Western Australia,"NDM, rmtF",1
+1,1,January 2017,Western Australia,OXA-48-like,1
+2,1,February 2017,Western Australia,OXA-48-like,1
+3,1,March 2017,Western Australia,OXA-48-like,1
+5,1,May 2017,Western Australia,OXA-48-like,1
+10,1,October 2017,Western Australia,OXA-48-like,1
+14,1,February 2018,Western Australia,OXA-48-like,1
+15,1,March 2018,Western Australia,OXA-48-like,1
+16,1,April 2018,Western Australia,OXA-48-like,1
+18,1,June 2018,Western Australia,OXA-48-like,1
+21,1,September 2018,Western Australia,OXA-48-like,1
+23,1,November 2018,Western Australia,OXA-48-like,1
+29,1,May 2019,Western Australia,OXA-48-like,1
+32,1,August 2019,Western Australia,OXA-48-like,1
+37,2,January 2020,Western Australia,OXA-48-like,2
+38,1,February 2020,Western Australia,OXA-48-like,1
+53,1,May 2021,Western Australia,OXA-48-like,1
+56,1,August 2021,Western Australia,OXA-48-like,1
+60,1,December 2021,Western Australia,OXA-48-like,1
+61,1,January 2022,Western Australia,OXA-48-like,1
+65,1,May 2022,Western Australia,OXA-48-like,1
+68,2,August 2022,Western Australia,OXA-48-like,2
+70,1,October 2022,Western Australia,OXA-48-like,1
+74,1,February 2023,Western Australia,OXA-48-like,1
+76,1,April 2023,Western Australia,OXA-48-like,1
+77,1,May 2023,Western Australia,OXA-48-like,1
+81,1,September 2023,Western Australia,OXA-48-like,1
+82,1,October 2023,Western Australia,OXA-48-like,1
+84,1,December 2023,Western Australia,OXA-48-like,1
+85,1,January 2024,Western Australia,OXA-48-like,1
+86,1,February 2024,Western Australia,OXA-48-like,1
+87,1,March 2024,Western Australia,OXA-48-like,1
+88,1,April 2024,Western Australia,OXA-48-like,1
+89,1,May 2024,Western Australia,OXA-48-like,1
+91,3,July 2024,Western Australia,OXA-48-like,3
+94,3,October 2024,Western Australia,OXA-48-like,3
+95,1,November 2024,Western Australia,OXA-48-like,1
+97,2,January 2025,Western Australia,OXA-48-like,2
+98,1,February 2025,Western Australia,OXA-48-like,1
+99,3,March 2025,Western Australia,OXA-48-like,3
+100,2,April 2025,Western Australia,OXA-48-like,2
+101,3,May 2025,Western Australia,OXA-48-like,3
+105,2,September 2025,Western Australia,OXA-48-like,2
+83,1,November 2023,Western Australia,"OXA-48-like, armA",1
+51,1,March 2021,Western Australia,"OXA-48-like, rmtF",1
+66,1,June 2022,Western Australia,"OXA-48-like, rmtF",1
+76,1,April 2023,Western Australia,"OXA-48-like, rmtF",1
+78,1,June 2023,Western Australia,"OXA-48-like, rmtF",1
+85,1,January 2024,Western Australia,"OXA-48-like, rmtF",1
+20,1,August 2018,Western Australia,VIM,1
+78,1,June 2023,Western Australia,VIM,1
+81,1,September 2023,Western Australia,VIM,1
+49,1,January 2021,Western Australia,armA,1
+72,1,December 2022,Western Australia,armA,1
+86,1,February 2024,Western Australia,armA,1
+36,1,December 2019,Western Australia,rmtB,1
+74,1,February 2023,Western Australia,rmtB,1
+80,1,August 2023,Western Australia,rmtB,1
+97,1,January 2025,Western Australia,rmtB,1
+56,1,August 2021,Western Australia,rmtC,1
+9,1,September 2017,Western Australia,rmtF,1
+43,1,July 2020,Western Australia,rmtF,1
+47,1,November 2020,Western Australia,rmtF,1
+57,1,September 2021,Western Australia,rmtF,1
+69,1,September 2022,Western Australia,rmtF,1
+94,1,October 2024,Western Australia,rmtF,1
